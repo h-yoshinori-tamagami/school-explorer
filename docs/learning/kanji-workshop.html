@@ -1,0 +1,207 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="kanji-api" content=""><link rel="canonical" href="https://chuju-ai.jp/learning/kanji-workshop.html"><meta property="og:title" content="漢字の工房"><meta property="og:image" content="https://chuju-ai.jp/kanji-workshop/workshop.jpg"><meta name="twitter:card" content="summary_large_image"><title>漢字の工房｜中受AI先生ラボ</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fa;color:#172143;font:16px/1.6 system-ui,sans-serif}header{background:white;border-bottom:1px solid #e2e8f0;padding:12px 5%;display:flex;align-items:center;justify-content:space-between}header img{width:123px;display:block}main{max-width:1060px;margin:auto;padding:30px 18px}h1,h2,p{margin:0 0 12px}.eyebrow{color:#4f46b3;font-size:.8rem;font-weight:800;letter-spacing:.13em}h1{font-size:clamp(29px,6vw,44px);line-height:1.2}.tabs,.actions,.tiles{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}button,select,a.share{font:inherit;font-weight:700;padding:9px 15px;border:1px solid #cdd4eb;border-radius:10px;background:white;color:#262357;cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #7367e8;outline-offset:3px}button.primary,button[aria-pressed=true],a.share{background:#4338a1;color:white;border-color:transparent}button:disabled{opacity:.45;cursor:default}.panel,.side{background:white;border:1px solid #e1e6f1;border-radius:20px;padding:clamp(16px,4vw,28px);box-shadow:0 8px 26px #2623570c}.layout{display:grid;gap:16px;grid-template-columns:minmax(0,1.8fr) minmax(220px,1fr)}.side{background:#f0efff}.meter{display:flex;justify-content:space-between;font-weight:800}.bar{height:7px;margin:10px 0 16px;border-radius:8px;background:#e1e3f4;overflow:hidden}.bar span{display:block;height:100%;background:#6856da;transition:width .2s}.stage{display:grid;place-items:center;min-height:240px;background:radial-gradient(ellipse at center,#fff,#e9ecff);border-radius:16px;padding:18px}.slots{display:grid;gap:4px;grid-template-columns:repeat(2,1fr)}.slots.vertical{grid-template-columns:1fr}.slot,.tile{min-width:64px;min-height:62px;font-family:serif;font-size:32px;text-align:center}.slot{border:2px dashed #9287d2;background:#ffffffb0}.tile{box-shadow:0 4px 0 #d4d0ee}.tile:active{transform:translateY(2px)}.glyph{font-family:serif;font-size:clamp(76px,16vw,142px);line-height:1.12}.tiles{justify-content:center}.choice{min-width:70px;font:700 36px serif}.ink .stage{background:repeating-linear-gradient(0deg,#fff 0 31px,#edf0fa 32px 33px);border:1px solid #dbe0ef}.notebook{display:flex;align-items:center;justify-content:center;gap:clamp(10px,4vw,32px)}.notebook .glyph{font-size:clamp(54px,10vw,100px)}.ink .slot{border-radius:2px}.arena .stage{background:#20234e;color:white}.arena .choice{background:#f1eeff}.setup label{display:inline-grid;gap:4px;margin:0 10px 10px 0}.result{font-size:clamp(32px,8vw,68px);font-weight:900;color:#4338a1}.muted,small{color:#596481}#feedback{min-height:1.6em}.success{animation:snap .3s ease-out}@keyframes snap{from{transform:scale(.85);opacity:.4}to{transform:scale(1);opacity:1}}@media(max-width:660px){.layout{grid-template-columns:1fr}.stage{min-height:190px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<header><img src="/images/chuju-ai-logo.png" alt="Chuju-AI"><small>学習ラボ · 漢字の工房</small></header>
+<style>
+.slots{display:grid;grid-template-columns:repeat(2,1fr);width:min(280px,100%);gap:8px}
+.slots[data-layout=TB],.slots[data-layout=TMB]{grid-template-columns:1fr}
+.slots[data-layout=TLR] .slot:first-child{grid-column:span 2}
+.slots[data-layout=HHH]{grid-template-columns:repeat(3,1fr)}
+.slots[data-layout=T3] .slot:first-child{grid-row:span 3}.slots[data-layout=T3] .slot:not(:first-child){grid-column:2}.slots[data-layout=TTB] .slot:first-child{grid-row:span 2}
+.slots[data-layout=TTB] .slot:not(:first-child){grid-column:2}
+.slot:disabled{opacity:1;background:#e9e7ff}.prompt{margin-bottom:12px}.stage{position:relative}.stage.wrong{background:#fff1f1;box-shadow:inset 0 0 0 2px #e9a5af}.wrong .slot{color:#8d2c47}.scatter .slot:not(:disabled){animation:scatter .55s cubic-bezier(.3,.3,.3,1) both}.scatter .slot:nth-child(even){--dx:52px;--turn:19deg}.scatter .slot:nth-child(odd){--dx:-52px;--turn:-19deg}@keyframes scatter{35%{transform:translate(0,-14px) scale(1.1)}100%{transform:translate(var(--dx),92px) rotate(var(--turn));opacity:0}}@media(max-width:400px){.slot,.tile{min-width:48px}}
+.part-art{display:block;width:48px;height:48px;margin:auto}.slots[data-layout="sequence"]{grid-template-columns:repeat(auto-fit,minmax(64px,1fr))}.slot[data-slot]{position:relative}
+
+.assembly{position:relative;width:min(100%,310px);aspect-ratio:1}.assembly>svg{width:100%;height:100%;display:block;overflow:visible}.assembly .slot{position:absolute;min-width:40px;min-height:40px;padding:0;transform:translate(-50%,-50%);border:1px solid #8d7bcc;background:#fff;color:#4338a1;font:800 17px system-ui;box-shadow:0 2px 8px #33267325}.assembly .slot:disabled{background:#e0d9ff}.assembly .slot.placed{background:#4338a1;color:white}.scatter .assembled [data-piece]{animation:fade-piece .5s ease-out both}@keyframes fade-piece{to{opacity:0}}.assembly-key{font-size:.8rem;color:#596481}
+</style>
+<main><p class="eyebrow">国語 / 漢字の部品</p><h1>漢字の工房</h1><p class="muted">部品を選んで漢字を作る、10問のタイムアタック。</p><div id="ui"></div></main>
+<script>
+const api = document.querySelector('meta[name="kanji-api"]').content;
+const assets = '/kanji-workshop';
+const root = document.querySelector('#ui');
+const levels = ['入門','標準','挑戦','ハード'];
+let practice = null;
+const params = new URLSearchParams(location.search);
+let id, question, started, timer, selected = -1, placed = [], index = 0, busy = false;
+const timeText = ms => (ms / 1000).toFixed(1) + ' 秒';
+async function request(path, body) {
+  const response = await fetch(body === undefined ? path : api + path, body === undefined ? {} : {
+    method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)
+  });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error);
+  return data;
+}
+function setup() {
+  root.innerHTML = '<section class="panel setup"><h2>10問に挑戦</h2><label>学年<select id="grade" required><option value="">学年を選ぶ</option>'+Array.from({length:6},(_,i)=>'<option value="'+(i+1)+'">小学'+(i+1)+'年</option>').join('')+'</select></label><label>レベル<select id="level">'+levels.map((name,i)=>'<option value="'+i+'">'+name+'</option>').join('')+'</select></label><p class="muted">学年を変えると出題する漢字が変わります。標準・挑戦では部品の候補が増えます。10問は毎回変わります。ハードはその学年の全配当漢字が候補です。</p><button class="primary" id="start">10問スタート</button> <button id="practice">学年の漢字を全て練習</button><p id="feedback" aria-live="polite"></p></section>';
+  const grade = document.querySelector('#grade');
+  const level = document.querySelector('#level');
+  if (/^[1-6]$/.test(params.get('grade') ?? '')) grade.value = params.get('grade');
+  level.value = levels[+params.get('level')] ? params.get('level') || '0' : '0';
+  document.querySelector('#practice').onclick = async event => {
+    if (!grade.value) { grade.reportValidity(); return; }
+    event.target.disabled = true;
+    try {
+      const rows = await request(assets+'/practice-'+grade.value+'.json');
+      practice = {rows, length:rows.length};
+      index = 0; busy = false; await nextPractice();
+    } catch (error) {
+      document.querySelector('#feedback').textContent = error.message;
+      event.target.disabled = false;
+    }
+  };
+  if (!api) {
+    document.querySelector('#start').disabled = true;
+    document.querySelector('#feedback').textContent = '練習モードで遊べます。タイムアタックは準備中です。';
+  }
+  document.querySelector('#start').onclick = async event => {
+    if (!grade.value) { grade.reportValidity(); return; }
+    event.target.disabled = true;
+    try {
+      const game = await request('/start', {grade:+grade.value,level:+level.value});
+      ({id,question} = game);
+      busy = false; index = 0; started = performance.now(); beginQuestion();
+      timer = setInterval(() => {document.querySelector('#time').textContent = timeText(performance.now()-started)},100);
+    } catch (error) {
+      document.querySelector('#feedback').textContent = error.message;
+      event.target.disabled = false;
+    }
+  };
+}
+function beginQuestion() {selected = -1; placed = question.slots.map(() => null); renderQuestion();}
+function renderQuestion() {
+  const {reading, pool, slots, kind, art, positions, roles} = question;
+  const partText = part => part == null ? null : '<svg viewBox="0 0 109 109" class="part-art" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">'+art[part].map(path=>'<path d="'+path+'"/>').join('')+'</g></svg>';
+  const prompt = kind === 'fill' ? '「'+reading+'」と読む字の空いている部分を埋めよう'
+    : kind === 'parts' ? '部品を組み合わせて「'+reading+'」と読む字を作ろう'
+    : '「'+reading+'」と読む漢字を作ろう';
+  const slotMarkup = slots.map((fixed,i)=>'<button class="slot '+(placed[i]!==null?'placed':'')+'" data-slot="'+i+'" '+(fixed!==null?'disabled':'')+' aria-label="部品を場所 '+(i+1)+' に置く">'+(i+1)+'</button>').join('');
+  const board = '<div class="assembly"><svg viewBox="0 0 109 109" aria-hidden="true"><g class="guides"></g><g class="assembled"></g><g class="measure" visibility="hidden"></g></svg>'+slotMarkup+'</div>';
+  root.innerHTML = '<section class="panel"><div class="meter"><span>第 '+(index+1)+' / '+(practice?.length ?? 10)+' 問</span><span id="time">'+(practice?'練習':timeText(performance.now()-started))+'</span></div><div class="bar"><span style="width:'+index/(practice?.length ?? 10)*100+'%"></span></div><h2 class="prompt">'+prompt+'</h2><div class="stage">'+board+'</div><p class="assembly-key">点線が部品の範囲です。番号を選ぶと、その場所に置けます。</p><div class="tiles">'+pool.map((part,i)=>'<button class="tile" data-part="'+i+'" aria-pressed="'+(i===selected)+'" '+(placed.includes(i)?'disabled':'')+' aria-label="部品 '+(i+1)+'">'+partText(part)+'</button>').join('')+'</div><p id="feedback" aria-live="polite">部品を選んでから、入れる枠を選ぼう。</p><button id="pass">パス</button> <button id="exit">学年選択に戻る</button></section>';
+  const measure = root.querySelector('.measure');
+  const paths = list => list.map(d => '<path d="'+d+'"/>').join('');
+  function bounds(list) {
+    measure.innerHTML = paths(list);
+    return measure.getBBox();
+  }
+  const boxes = positions.map(bounds);
+  const anchors = [];
+  boxes.forEach((box,i) => {
+    const containsOther = boxes.some((other,j)=>j!==i && box.x <= other.x && box.y <= other.y && box.x+box.width >= other.x+other.width && box.y+box.height >= other.y+other.height);
+    const candidates = [
+      [box.x+box.width/2,box.y+box.height/2],
+      [box.x,box.y+box.height/2], [box.x+box.width/2,box.y],
+      [box.x+box.width,box.y+box.height/2], [box.x+box.width/2,box.y+box.height],
+    ];
+    const role = roles[i];
+    if (containsOther || role === 'kamae' || role === 'nyo') candidates.shift();
+    if (role === 'nyo') candidates.unshift([box.x+4,box.y+box.height*.8]);
+    const spacing = pair => Math.min(Infinity,...anchors.map(other=>Math.hypot(pair[0]-other[0],pair[1]-other[1])));
+    const anchor = candidates.find(pair=>spacing(pair)>=16) ?? candidates.sort((a,b)=>spacing(b)-spacing(a))[0];
+    anchors.push(anchor);
+    const button = root.querySelector('[data-slot="'+i+'"]');
+    button.style.left = (anchor[0]/109*100)+'%';
+    button.style.top = (anchor[1]/109*100)+'%';
+    const color = ['#6d52c4','#25678e','#a05060','#42704e'][i%4];
+    const x = box.x-2, y = box.y-2, w = box.width+4, h = box.height+4;
+    const outline = role === 'nyo' ? '<path d="M '+x+' '+y+' v '+h+' h '+w+'"'
+      : role === 'kamae' ? '<path d="M '+x+' '+(y+h)+' v '+(-h)+' h '+w+' v '+h+'"'
+      : '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="3"';
+    root.querySelector('.guides').insertAdjacentHTML('beforeend',outline+' fill="none" stroke="'+color+'" stroke-dasharray="2 2" stroke-width="1"/>');
+    button.style.borderColor = color;
+    const part = slots[i] ?? pool[placed[i]];
+    if (part == null) return;
+    const source = bounds(art[part]);
+    const sx = Math.max(box.width,3)/Math.max(source.width,3);
+    const sy = Math.max(box.height,3)/Math.max(source.height,3);
+    root.querySelector('.assembled').insertAdjacentHTML('beforeend','<g data-piece="'+i+'" fill="none" stroke="'+color+'" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate('+box.x+' '+box.y+') scale('+sx+' '+sy+') translate('+(-source.x)+' '+(-source.y)+')">'+paths(art[part])+'</g>');
+  });
+  measure.replaceChildren();
+  root.querySelectorAll('.part-art').forEach(svg => {
+    const box = svg.querySelector('g').getBBox();
+    const side = Math.max(box.width, box.height) + 14;
+    svg.setAttribute('viewBox', [box.x + (box.width-side)/2, box.y + (box.height-side)/2, side, side].join(' '));
+  });
+  root.querySelectorAll('[data-part]').forEach(button => button.onclick = () => {
+    if (busy) return;
+    selected = +button.dataset.part;
+    renderQuestion();
+    root.querySelector('.slot:not(:disabled)')?.focus();
+  });
+  root.querySelectorAll('[data-slot]').forEach(button => button.onclick = () => {
+    if (busy || selected < 0) return;
+    placed[+button.dataset.slot] = selected; selected = -1;
+    renderQuestion();
+    if (slots.every((fixed,i)=>fixed !== null || placed[i] !== null)) submit(false);
+    else root.querySelector('.tile:not(:disabled)')?.focus();
+  });
+  root.querySelector('#pass').onclick = () => submit(true);
+  root.querySelector('#exit').onclick = () => { if(busy)return; clearInterval(timer); practice=null; setup(); };
+}
+async function nextPractice() {
+  if (index === practice.length) {
+    practice = null;
+    root.innerHTML = '<section class="panel"><h2>この学年の練習はここまで</h2><button id="again">学年選択に戻る</button></section>';
+    root.querySelector('#again').onclick = setup;
+    return;
+  }
+  question = practice.rows[index].question;
+  beginQuestion();
+}
+const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
+async function submit(pass) {
+  if (busy) return;
+  busy = true;
+  root.querySelector('#pass').disabled = true;
+  try {
+    const parts = question.slots.map((fixed,i)=>fixed ?? question.pool[placed[i]] ?? null);
+    const reply = practice
+      ? {incorrect: !pass && JSON.stringify(parts) !== JSON.stringify(practice.rows[index].parts), char: pass ? null : practice.rows[index].char}
+      : await request('/answer', {id,index,pass,parts});
+    if (reply.incorrect) {
+      const stage = root.querySelector('.stage');
+      stage.classList.add('wrong');
+      root.querySelector('#feedback').textContent = 'おしい！ 3秒後に部品が戻ります。';
+      await wait(3000);
+      stage.classList.add('scatter');
+      await wait(matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 550);
+      busy = false; beginQuestion();
+      root.querySelector('.tile')?.focus();
+      return;
+    }
+    if (reply.char) {
+      root.querySelector('.stage').innerHTML = '<div class="glyph success">'+reply.char+'</div>';
+      root.querySelector('#feedback').textContent = '正解！';
+      await wait(250);
+    }
+    if (practice) {index++; await nextPractice(); busy=false; return;}
+    if (reply.result) {clearInterval(timer); showResult(reply.result);return;}
+    index++; question = reply.question; busy = false; beginQuestion();
+    root.querySelector('.tile')?.focus();
+  } catch (error) {
+    busy = false;
+    root.querySelector('#feedback').textContent = error.message;
+    root.querySelector('#pass').disabled = false;
+    const retry = document.createElement('button');
+    retry.textContent = '再試行';
+    retry.onclick = () => { retry.remove(); submit(pass); };
+    root.querySelector('#pass').after(retry);
+  }
+}
+function showResult(result) {
+  const xLink = new URL(assets+'/share/'+result.grade+'-'+result.level+'-'+result.rank+'.html',location.origin);
+  const challenge = new URL(location.pathname,location.origin);
+  challenge.searchParams.set('level',result.level);
+  challenge.searchParams.set('grade',result.grade);
+  const shareText = 'バラバラの漢字、何秒で組める？\n小学'+result.grade+'年・'+levels[result.level]+'｜'+result.score+'/10問正解｜'+timeText(result.ms);
+  root.innerHTML = '<section class="panel"><p class="eyebrow">'+'小学'+result.grade+'年・'+levels[result.level]+'</p><h2>チャレンジ結果</h2><div class="stage"><p class="result">'+result.rank+' ランク</p><p>'+result.score+' / 10 問正解 · '+timeText(result.ms)+'</p></div><p class="muted">同学年・同レベルの記録 '+result.players+' 件 · '+(result.rankMode==='time'?'タイム基準':'順位基準')+'</p><div class="actions"><button class="primary" id="again">もう一度挑戦</button><button id="copy">挑戦リンクをコピー</button><a class="share" id="share" target="_blank" rel="noopener">Xで共有</a></div><p id="notice" aria-live="polite"></p></section>';
+  root.querySelector('#again').onclick = () => location.href = challenge.href;
+  root.querySelector('#share').href = 'https://x.com/intent/post?text='+encodeURIComponent(shareText)+'&url='+encodeURIComponent(xLink.href);
+  root.querySelector('#copy').onclick = async () => {
+    try {await navigator.clipboard.writeText(challenge.href);document.querySelector('#notice').textContent = 'コピーしました';}
+    catch {window.prompt('挑戦リンクをコピー',challenge.href);}
+  };
+}
+setup();
+</script></html>
