@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[2739,["6831","static/chunks/6831-99d0df76fc2e141a.js","5197","static/chunks/app/autumn-events/page-773eed650e303123.js"],"AutumnEventsPage"]
+2:I[2739,["6831","static/chunks/6831-99d0df76fc2e141a.js","5197","static/chunks/app/autumn-events/page-1e85123797e49f7e.js"],"AutumnEventsPage"]
 3:I[1091,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Or74phUeVhOKzPsFU-tmU"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"OHjntKX56fWelkmx874Nc"}
 5:null

@@ -1,0 +1,71 @@
+import { GRADES, LEVELS } from "./questions.mjs";
+import { medalFor, MEDALS } from "./rules.mjs";
+
+export const ITEMS = [
+  { id: "lantern", icon: "✦", name: "みちびきのランタン", requirement: "2つの学年をクリア",
+    count: (p) => GRADES.filter((grade) => p.records[grade]?.medal).length, target: 2 },
+  { id: "cape", icon: "◆", name: "月かげのマント", requirement: "銅1・銀2・金3として、メダルの合計が4点",
+    count: (p) => Object.values(p.records).reduce((sum, record) => sum + record.medal, 0), target: 4 },
+  { id: "crown", icon: "♛", name: "ことばの王冠", requirement: "さいごの全学年ステージをクリア",
+    count: (p) => Number(Boolean(p.records.final?.medal)), target: 1 },
+];
+
+export function unlockedItems(progress) {
+  return ITEMS.filter((item) => progress.items[item.id]);
+}
+
+export function parseProgress(raw) {
+  const source = raw && typeof raw === "object" ? raw : {};
+  const records = {};
+  for (const level of Object.keys(LEVELS)) {
+    const record = source.records?.[level];
+    if (!record || !Number.isInteger(record.medal) || record.medal < 1 || record.medal > 3) continue;
+    records[level] = {
+      medal: record.medal,
+      times: Array.isArray(record.times) ? record.times.filter((ms) => Number.isFinite(ms) && ms >= 0).sort((a, b) => a - b).slice(0, 5) : [],
+      clears: Number.isSafeInteger(record.clears) && record.clears > 0 ? record.clears : 1,
+    };
+  }
+  const progress = {
+    records,
+    history: Array.isArray(source.history) ? source.history.filter((id) => typeof id === "string").slice(0, 32) : [],
+    items: {},
+    equipped: null,
+    introduced: source.introduced === true,
+    bossSeen: source.bossSeen === true,
+  };
+  for (const item of ITEMS) {
+    const stamp = source.items?.[item.id]?.unlockedAt;
+    if (typeof stamp === "string" || item.count(progress) >= item.target || (source.cape && item.id === "cape")) {
+      progress.items[item.id] = { unlockedAt: typeof stamp === "string" ? stamp : null };
+    }
+  }
+  const equipped = source.equipped ?? (source.cape === true ? "cape" : null);
+  if (typeof equipped === "string" && progress.items[equipped]) progress.equipped = equipped;
+  return progress;
+}
+
+export function recordClear(progress, { level, timed, elapsed, misses }, now = new Date()) {
+  const record = progress.records[level] ?? { medal: 0, times: [], clears: 0 };
+  const medal = medalFor(timed, elapsed, misses, level);
+  const best = timed && elapsed < (record.times[0] ?? Infinity);
+  const medalUpgrade = medal > record.medal;
+  record.medal = Math.max(record.medal, medal);
+  record.clears++;
+  if (timed) record.times = [...record.times, Math.round(elapsed)].sort((a, b) => a - b).slice(0, 5);
+  progress.records[level] = record;
+  const awarded = ITEMS.filter((item) => !progress.items[item.id] && item.count(progress) >= item.target);
+  for (const item of awarded) progress.items[item.id] = { unlockedAt: now.toISOString() };
+  return { medal, best, awarded, medalUpgrade };
+}
+
+export function makeShareResult(progress, level, run) {
+  return {
+    level: LEVELS[level],
+    medal: MEDALS[run.latest.medal],
+    time: run.timed ? (run.elapsed / 1000).toFixed(1) + "秒" : "",
+    equipped: ITEMS.find((item) => item.id === progress.equipped)?.name ?? "",
+    isFinal: level === "final",
+    best: run.latest.best,
+  };
+}

@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[4328,["6831","static/chunks/6831-99d0df76fc2e141a.js","9633","static/chunks/9633-4be069a20ce5f20b.js","12","static/chunks/app/admission-plan/page-ef60c5157171153e.js"],"AdmissionPlanPage"]
+2:I[4328,["6831","static/chunks/6831-99d0df76fc2e141a.js","9633","static/chunks/9633-b958583394631e8c.js","12","static/chunks/app/admission-plan/page-ef60c5157171153e.js"],"AdmissionPlanPage"]
 3:I[1091,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Or74phUeVhOKzPsFU-tmU"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"OHjntKX56fWelkmx874Nc"}
 5:null

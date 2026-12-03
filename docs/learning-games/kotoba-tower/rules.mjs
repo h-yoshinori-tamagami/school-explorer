@@ -1,0 +1,91 @@
+import { GRADES, QUESTIONS } from "./questions.mjs";
+
+export const MEDALS = ["", "銅", "銀", "金"];
+export const TARGET_MS = 35000;
+export const DOORS = 3;
+export const GUARDIAN_HP = 90;
+export const PLAYER_HP = 100;
+
+export function shuffle(items, random = Math.random) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.min(i, Math.floor(random() * (i + 1)));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
+export function poolFor(level) {
+  return QUESTIONS.filter((question) => level === "final" || question.grade === level);
+}
+
+export function chooseDoors(level, random = Math.random) {
+  const pool = poolFor(level);
+  if (level === "final") {
+    const grades = shuffle(GRADES, random).slice(0, DOORS);
+    return grades.map((grade) => shuffle(poolFor(grade), random)[0]);
+  }
+  const kanji = shuffle(pool.filter(({ kind }) => kind === "kanji"), random)[0];
+  const idiom = shuffle(pool.filter(({ kind }) => kind === "idiom"), random)[0];
+  return shuffle([kanji, idiom, shuffle(pool.filter((q) => q !== kanji && q !== idiom), random)[0]], random);
+}
+
+export function chooseReview(question, history, usedIds = []) {
+  const used = new Set(usedIds);
+  const sameKind = poolFor(question.grade).filter((q) => q.kind === question.kind && q.id !== question.id);
+  const unseen = sameKind.filter((q) => !used.has(q.id));
+  const candidatePool = unseen.length ? unseen : sameKind;
+  const byId = new Map(candidatePool.map((q) => [q.id, q]));
+  const prior = [...new Set(history)].filter((id) => byId.has(id)).slice(0, 2).map((id) => byId.get(id));
+  if (prior.length) return prior;
+  return [candidatePool.find((q) => q.unit === question.unit) ?? candidatePool[0]].filter(Boolean);
+}
+
+// A long battle can exhaust its pool. In that case keep the immediately previous
+// question excluded if any other question is available.
+export function chooseBossQuestion(level, usedIds = [], excludedIds = [], random = Math.random) {
+  const pool = poolFor(level);
+  const used = new Set(usedIds);
+  const excluded = new Set(excludedIds);
+  const withoutExcluded = pool.filter((q) => !excluded.has(q.id));
+  const fresh = withoutExcluded.filter((q) => !used.has(q.id));
+  let candidates = fresh.length ? fresh : withoutExcluded;
+  if (candidates.length === 0) candidates = pool;
+
+  if (level === "final") {
+    const coveredGrades = new Set(pool.filter((q) => used.has(q.id)).map((q) => q.grade));
+    const newGrades = candidates.filter((q) => !coveredGrades.has(q.grade));
+    if (newGrades.length) candidates = newGrades;
+  }
+
+  const seenKanji = pool.filter((q) => used.has(q.id) && q.kind === "kanji").length;
+  const seenIdioms = pool.filter((q) => used.has(q.id) && q.kind === "idiom").length;
+  if (seenKanji !== seenIdioms) {
+    const lessSeenKind = seenKanji > seenIdioms ? "idiom" : "kanji";
+    const balanced = candidates.filter((q) => q.kind === lessSeenKind);
+    if (balanced.length) candidates = balanced;
+  }
+  return candidates[Math.floor(random() * candidates.length)];
+}
+
+export function recentMistake(history, id) {
+  return [id, ...history.filter((item) => item !== id)].slice(0, 32);
+}
+
+export function medalFor(timed, elapsed, misses) {
+  if (misses) return 1;
+  return timed && elapsed <= TARGET_MS ? 3 : 2;
+}
+
+export function resolveBattleTurn(correct, guardianHp, playerHp, random = Math.random) {
+  const rollDamage = (min, max) => min + Math.floor(random() * (max - min + 1));
+  const guardianDamage = correct ? Math.min(guardianHp, rollDamage(28, 36)) : 0;
+  const nextGuardianHp = guardianHp - guardianDamage;
+  const counters = nextGuardianHp > 0 && random() < (correct ? 0.25 : 0.75);
+  const playerDamage = counters ? Math.min(playerHp, correct ? rollDamage(9, 16) : rollDamage(26, 35)) : 0;
+  return { guardianHp: nextGuardianHp, playerHp: playerHp - playerDamage, guardianDamage, playerDamage };
+}
+
+export function finalUnlocked(records) {
+  return GRADES.every((grade) => records[grade]?.medal > 0);
+}
