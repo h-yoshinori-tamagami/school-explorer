@@ -2,16 +2,20 @@ import { GRADES, LEVELS } from "./questions.mjs";
 import { medalFor, MEDALS } from "./rules.mjs";
 
 export const ITEMS = [
-  { id: "lantern", icon: "✦", name: "みちびきのランタン", requirement: "2つの学年をクリア",
+  { id: "lantern", type: "あかり", icon: "✦", name: "みちびきのランタン", requirement: "2つの学年をクリア",
     count: (p) => GRADES.filter((grade) => p.records[grade]?.medal).length, target: 2 },
-  { id: "cape", icon: "◆", name: "月かげのマント", requirement: "銅1・銀2・金3として、メダルの合計が4点",
+  { id: "cape", type: "上着", icon: "◆", name: "月かげのマント", requirement: "どう1・銀2・金3として、メダルの合計が4点",
     count: (p) => Object.values(p.records).reduce((sum, record) => sum + record.medal, 0), target: 4 },
-  { id: "crown", icon: "♛", name: "ことばの王冠", requirement: "さいごの全学年ステージをクリア",
+  { id: "crown", type: "かぶりもの", icon: "♛", name: "ことばのおうかん", requirement: "さいごの全学年ステージをクリア",
     count: (p) => Number(Boolean(p.records.final?.medal)), target: 1 },
 ];
 
 export function unlockedItems(progress) {
   return ITEMS.filter((item) => progress.items[item.id]);
+}
+
+function validTimes(times) {
+  return Array.isArray(times) ? times.filter((ms) => Number.isFinite(ms) && ms >= 0).sort((a, b) => a - b).slice(0, 5) : [];
 }
 
 export function parseProgress(raw) {
@@ -22,11 +26,13 @@ export function parseProgress(raw) {
     if (!record || !Number.isInteger(record.medal) || record.medal < 1 || record.medal > 3) continue;
     records[level] = {
       medal: record.medal,
-      times: Array.isArray(record.times) ? record.times.filter((ms) => Number.isFinite(ms) && ms >= 0).sort((a, b) => a - b).slice(0, 5) : [],
+      times: validTimes(source.course === 2 ? record.times : []),
+      legacyTimes: validTimes(source.course === 2 ? record.legacyTimes : record.times),
       clears: Number.isSafeInteger(record.clears) && record.clears > 0 ? record.clears : 1,
     };
   }
   const progress = {
+    course: 2,
     records,
     history: Array.isArray(source.history) ? source.history.filter((id) => typeof id === "string").slice(0, 32) : [],
     items: {},

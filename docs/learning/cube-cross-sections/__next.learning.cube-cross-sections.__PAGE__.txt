@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[5799,["6831","static/chunks/6831-99d0df76fc2e141a.js","5965","static/chunks/5965-16029b00a7744bf6.js","7957","static/chunks/app/learning/cube-cross-sections/page-18e1492f32ae997b.js"],"ArticleHeader"]
-3:I[6337,["6831","static/chunks/6831-99d0df76fc2e141a.js","5965","static/chunks/5965-16029b00a7744bf6.js","7957","static/chunks/app/learning/cube-cross-sections/page-18e1492f32ae997b.js"],"CubeCrossSectionsLesson"]
+2:I[5799,["6831","static/chunks/6831-99d0df76fc2e141a.js","5965","static/chunks/5965-ab4fe38cd9e027db.js","7957","static/chunks/app/learning/cube-cross-sections/page-18e1492f32ae997b.js"],"ArticleHeader"]
+3:I[6337,["6831","static/chunks/6831-99d0df76fc2e141a.js","5965","static/chunks/5965-ab4fe38cd9e027db.js","7957","static/chunks/app/learning/cube-cross-sections/page-18e1492f32ae997b.js"],"CubeCrossSectionsLesson"]
 4:I[1091,[],"OutletBoundary"]
 5:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[var(--color-page)]","children":[["$","$L2",null,{}],["$","$L3",null,{}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"OHjntKX56fWelkmx874Nc"}
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[var(--color-page)]","children":[["$","$L2",null,{}],["$","$L3",null,{}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"H2oYS-ml1zHbPUYrtTiFU"}
 6:null

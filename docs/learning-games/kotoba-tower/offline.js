@@ -2,11 +2,12 @@
 const BASE = new URL(self.registration.scope);
 const CACHE_PREFIX = "kotoba-tower:" + BASE.pathname + ":";
 // Bump this when changing any saved game file so devices install a complete new set.
-const CACHE = CACHE_PREFIX + "4";
+const CACHE = CACHE_PREFIX + "23";
 const ENTRY = new URL("index.html", BASE);
 const FILES = [
   "index.html", "tower.css", "tower.mjs", "rules.mjs", "questions.mjs", "offline-client.mjs",
   "dialogue-clock.mjs", "progress.mjs", "sfx.mjs", "share.mjs",
+  "guardian-g3.webp", "guardian-g4.webp", "guardian-g5.webp", "guardian-g6.webp",
   "doors.webp", "review.webp", "guardian.webp", "player.png", "logo.webp", "stage-explore.wav", "stage-review.wav", "guardian-battle.wav",
 ].map((file) => new URL(file, BASE).href);
 const RESOURCES = new Set(FILES);
@@ -96,9 +97,9 @@ async function withRange(response, range) {
 function offlinePage() {
   return new Response(`<!doctype html><html lang="ja"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>ことばの塔</title>
-<body><main><h1>ことばの塔</h1>
-<p>保存したゲームの一部が見つかりません。インターネットにつないで、ゲームを開き直してください。</p>
+<meta name="robots" content="noindex,nofollow"><title>ことばのとう</title>
+<body><main><h1>ことばのとう</h1>
+<p>ほぞんしたゲームの一部が見つかりません。インターネットにつないで、ゲームを開き直してください。</p>
 <p><a href="${ENTRY.pathname}">もういちど開く</a></p></main></body></html>`, {
     status: 503,
     headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" },

@@ -1,8 +1,8 @@
 import { GRADES, QUESTIONS } from "./questions.mjs";
 
-export const MEDALS = ["", "銅", "銀", "金"];
-export const TARGET_MS = 35000;
-export const DOORS = 3;
+export const MEDALS = ["", "どう", "銀", "金"];
+export const TARGET_MS = 120000;
+export const DOORS = 18;
 export const GUARDIAN_HP = 90;
 export const PLAYER_HP = 100;
 
@@ -20,14 +20,15 @@ export function poolFor(level) {
 }
 
 export function chooseDoors(level, random = Math.random) {
-  const pool = poolFor(level);
-  if (level === "final") {
-    const grades = shuffle(GRADES, random).slice(0, DOORS);
-    return grades.map((grade) => shuffle(poolFor(grade), random)[0]);
-  }
-  const kanji = shuffle(pool.filter(({ kind }) => kind === "kanji"), random)[0];
-  const idiom = shuffle(pool.filter(({ kind }) => kind === "idiom"), random)[0];
-  return shuffle([kanji, idiom, shuffle(pool.filter((q) => q !== kanji && q !== idiom), random)[0]], random);
+  const grades = level === "final" ? shuffle(GRADES, random) : [level];
+  const decks = grades.map((grade) => {
+    const pool = poolFor(grade);
+    const kanji = shuffle(pool.filter((q) => q.kind === "kanji"), random);
+    const idioms = shuffle(pool.filter((q) => q.kind === "idiom"), random);
+    return kanji.flatMap((q, i) => shuffle([q, idioms[i]], random));
+  });
+  return shuffle(Array.from({ length: DOORS }, (_, i) =>
+    decks[i % decks.length][Math.floor(i / decks.length)]), random);
 }
 
 export function chooseReview(question, history, usedIds = []) {
