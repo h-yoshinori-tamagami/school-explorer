@@ -25,7 +25,7 @@ export function chooseDoors(level, random = Math.random) {
     const pool = poolFor(grade);
     const kanji = shuffle(pool.filter((q) => q.kind === "kanji"), random);
     const idioms = shuffle(pool.filter((q) => q.kind === "idiom"), random);
-    return kanji.flatMap((q, i) => shuffle([q, idioms[i]], random));
+    return idioms.flatMap((q, i) => shuffle([kanji[i], q], random));
   });
   return shuffle(Array.from({ length: DOORS }, (_, i) =>
     decks[i % decks.length][Math.floor(i / decks.length)]), random);

@@ -5,7 +5,7 @@ export function challengeUrl(pageUrl, level) {
   const host = url.hostname.toLowerCase();
   if (url.protocol !== "https:" || host === "localhost" || host.endsWith(".local") ||
       /^\d+\.\d+\.\d+\.\d+$/.test(host) || host.startsWith("[") || !VALID_CHALLENGES.has(level)) return "";
-  url.pathname = "/learning-games/kotoba-tower/index.html";
+  url.pathname = "/learning-games/kotoba-tower/";
   url.search = "";
   url.searchParams.set("challenge", level);
   url.hash = "";

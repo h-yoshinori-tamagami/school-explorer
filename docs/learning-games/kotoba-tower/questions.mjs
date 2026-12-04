@@ -1,3 +1,5 @@
+import { KANJI_ROUNDS } from "./kanji-rounds.mjs";
+
 export const LEVELS = { g3: "小3まで", g4: "小4", g5: "小5", g6: "小6", final: "全学年" };
 export const GRADES = ["g3", "g4", "g5", "g6"];
 
@@ -126,7 +128,7 @@ const content = {
   ],
 };
 
-export const QUESTIONS = Object.entries(content).flatMap(([grade, rows]) =>
+const authored = Object.entries(content).flatMap(([grade, rows]) =>
   rows.map(([id, unit, prompt, answer, wrongA, wrongB, hint, explanation]) => ({
     id,
     grade,
@@ -139,3 +141,19 @@ export const QUESTIONS = Object.entries(content).flatMap(([grade, rows]) =>
     explanation,
   })),
 );
+
+const kanjiQuestions = Object.entries(KANJI_ROUNDS).flatMap(([grade, rows]) =>
+  rows.map(([answer, reading, wrongA, wrongB]) => ({
+    id: "kanji-" + answer.codePointAt(0).toString(16),
+    grade,
+    unit: WRITE,
+    kind: "kanji",
+    prompt: `「${reading}」と読む字はどれ？`,
+    answer,
+    choices: [answer, wrongA, wrongB],
+    hint: "ひとつずつ、しっているよみかたをおもいだそう。",
+    explanation: `「${answer}」には「${reading}」という読み方があるよ。`,
+  })),
+);
+
+export const QUESTIONS = [...authored, ...kanjiQuestions];

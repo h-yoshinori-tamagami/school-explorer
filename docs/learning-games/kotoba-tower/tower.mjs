@@ -271,7 +271,7 @@ function menu() {
     ${challenge === level ? '<p class="callout">ちょうせんじょうがとどいた！ きみも番人にいどもう。</p>' : ""}
     ${challenge === "final" && level !== "final" ? '<p class="callout">全学年へのちょうせんじょうがとどいた！ まず学年ごとのステージをクリアしよう。</p>' : ""}
     <p>目安は6分くらい。とびら ${DOORS} 問と番人バトル · ${poolFor(level).length} 問から出題 · ${units.join("、")}</p>
-    <p class="meta">かんようくの学年はゲーム内の目安です。</p>
+    <p class="meta">漢字は学年ごとの全ての字から出ます。かんようくはゲームでえらんだ言い方から出ます。</p>
     <div class="start-actions">
       <button class="start-adventure" data-action="start">ぼうけんを始める</button>
       <button data-action="timed" ${record?.medal ? "" : "disabled"}>タイムアタックモードで<ruby>挑戦<rt>ちょうせん</rt></ruby></button>
