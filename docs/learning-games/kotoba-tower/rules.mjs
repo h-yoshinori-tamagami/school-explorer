@@ -19,12 +19,16 @@ export function poolFor(level) {
   return QUESTIONS.filter((question) => level === "final" || question.grade === level);
 }
 
-export function chooseDoors(level, random = Math.random) {
+export function chooseDoors(level, random = Math.random, difficulty = 1) {
   const grades = level === "final" ? shuffle(GRADES, random) : [level];
   const decks = grades.map((grade) => {
     const pool = poolFor(grade);
     const kanji = shuffle(pool.filter((q) => q.kind === "kanji"), random);
-    const idioms = shuffle(pool.filter((q) => q.kind === "idiom"), random);
+    const idioms = shuffle(pool.filter(q => q.kind === "idiom"), random);
+    if (difficulty === 0) kanji.sort((a, b) => Number(a.unit === "漢字の書き" && !a.id.startsWith("kanji-")) -
+      Number(b.unit === "漢字の書き" && !b.id.startsWith("kanji-")));
+    if (difficulty === 0) idioms.sort((a, b) => Number(a.unit.endsWith("使い方")) - Number(b.unit.endsWith("使い方")));
+    if (difficulty === 2) idioms.sort((a, b) => Number(b.unit.endsWith("使い方")) - Number(a.unit.endsWith("使い方")));
     return idioms.flatMap((q, i) => shuffle([kanji[i], q], random));
   });
   return shuffle(Array.from({ length: DOORS }, (_, i) =>
@@ -78,12 +82,12 @@ export function medalFor(timed, elapsed, misses) {
   return timed && elapsed <= TARGET_MS ? 3 : 2;
 }
 
-export function resolveBattleTurn(correct, guardianHp, playerHp, random = Math.random) {
+export function resolveBattleTurn(correct, guardianHp, playerHp, random = Math.random, damageScale = 1) {
   const rollDamage = (min, max) => min + Math.floor(random() * (max - min + 1));
   const guardianDamage = correct ? Math.min(guardianHp, rollDamage(28, 36)) : 0;
   const nextGuardianHp = guardianHp - guardianDamage;
   const counters = nextGuardianHp > 0 && random() < (correct ? 0.25 : 0.75);
-  const playerDamage = counters ? Math.min(playerHp, correct ? rollDamage(9, 16) : rollDamage(26, 35)) : 0;
+  const playerDamage = counters ? Math.min(playerHp, Math.round((correct ? rollDamage(9, 16) : rollDamage(26, 35)) * damageScale)) : 0;
   return { guardianHp: nextGuardianHp, playerHp: playerHp - playerDamage, guardianDamage, playerDamage };
 }
 

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://chuju-ai.jp/learning/kotoba-tower">
   <meta property="og:title" content="ことばのとう（ベータ）｜中受AI先生">
-  <meta property="og:description" content="漢字とかんようくでとびらを開け、ししの番人にいどもう。きみは何秒でクリアできる？">
+  <meta property="og:description" content="漢字とかんようくでとびらを開け、ステージごとの番人にいどもう。きみは何秒でクリアできる？">
   <meta property="og:image" content="https://chuju-ai.jp/images/og/learning/kotoba-tower.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#103638">
@@ -13,6 +13,19 @@
   <link rel="stylesheet" href="tower.css">
 </head>
 <body>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <filter id="monster-cutout" color-interpolation-filters="sRGB">
+      <feColorMatrix in="SourceGraphic" type="matrix" values="
+        0 0 0 0 0
+        0 0 0 0 0
+        0 0 0 0 0
+        .34 .33 .33 0 0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="13" intercept="-1.45"/>
+      </feComponentTransfer>
+      <feComposite in="SourceGraphic" operator="in"/>
+    </filter>
+  </svg>
   <main class="tower">
     <header class="top">
       <span class="brand"><img src="logo.webp" width="40" height="24" alt="">中受AI先生ラボ <small>ベータ</small></span>

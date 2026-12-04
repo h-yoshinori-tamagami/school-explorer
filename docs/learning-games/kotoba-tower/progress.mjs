@@ -32,6 +32,13 @@ export function parseProgress(raw) {
     };
   }
   const progress = {
+    caught: Object.fromEntries(Array.from({ length: 24 }, (_, id) => id)
+      .filter(id => Number.isSafeInteger(source.caught?.[id]) && source.caught[id] > 0)
+      .map(id => [id, source.caught[id]])),
+    courses: Object.fromEntries(Object.entries(source.courses ?? {}).filter(([key, value]) =>
+      /^(g[3-6]|final):[0-2]$/.test(key) && value?.medal >= 1 && value.medal <= 3)
+      .map(([key, value]) => [key, { ...value, times: validTimes(value.times) }])),
+    playMs: Number.isFinite(source.playMs) && source.playMs > 0 ? source.playMs : 0,
     course: 2,
     records,
     history: Array.isArray(source.history) ? source.history.filter((id) => typeof id === "string").slice(0, 32) : [],
@@ -51,16 +58,16 @@ export function parseProgress(raw) {
   return progress;
 }
 
-export function recordClear(progress, { level, timed, elapsed, misses }, now = new Date()) {
-  const record = progress.records[level] ?? { medal: 0, times: [], clears: 0 };
+export function recordClear(progress, { level, timed, elapsed, misses }, now = new Date(), records = progress.records, saveTime = true) {
+  const record = records[level] ?? { medal: 0, times: [], clears: 0 };
   const medal = medalFor(timed, elapsed, misses, level);
   const best = timed && elapsed < (record.times[0] ?? Infinity);
   const medalUpgrade = medal > record.medal;
   record.medal = Math.max(record.medal, medal);
   record.clears++;
-  if (timed) record.times = [...record.times, Math.round(elapsed)].sort((a, b) => a - b).slice(0, 5);
-  progress.records[level] = record;
-  const awarded = ITEMS.filter((item) => !progress.items[item.id] && item.count(progress) >= item.target);
+  if (timed && saveTime) record.times = [...record.times, Math.round(elapsed)].sort((a, b) => a - b).slice(0, 5);
+  records[level] = record;
+  const awarded = (records === progress.records ? ITEMS : []).filter((item) => !progress.items[item.id] && item.count(progress) >= item.target);
   for (const item of awarded) progress.items[item.id] = { unlockedAt: now.toISOString() };
   return { medal, best, awarded, medalUpgrade };
 }

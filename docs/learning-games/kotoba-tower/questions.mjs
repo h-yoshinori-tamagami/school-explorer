@@ -143,7 +143,7 @@ const authored = Object.entries(content).flatMap(([grade, rows]) =>
 );
 
 const kanjiQuestions = Object.entries(KANJI_ROUNDS).flatMap(([grade, rows]) =>
-  rows.map(([answer, reading, wrongA, wrongB]) => ({
+  rows.map(([answer, reading, wrongA, wrongB, easyA, easyB]) => ({
     id: "kanji-" + answer.codePointAt(0).toString(16),
     grade,
     unit: WRITE,
@@ -151,6 +151,8 @@ const kanjiQuestions = Object.entries(KANJI_ROUNDS).flatMap(([grade, rows]) =>
     prompt: `「${reading}」と読む字はどれ？`,
     answer,
     choices: [answer, wrongA, wrongB],
+    easyChoices: [answer, easyA, easyB],
+    standardChoices: [answer, wrongA, easyB],
     hint: "ひとつずつ、しっているよみかたをおもいだそう。",
     explanation: `「${answer}」には「${reading}」という読み方があるよ。`,
   })),
