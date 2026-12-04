@@ -2,7 +2,7 @@
 const BASE = new URL(self.registration.scope);
 const CACHE_PREFIX = "kotoba-tower:" + BASE.pathname + ":";
 // Bump this when changing any saved game file so devices install a complete new set.
-const CACHE = CACHE_PREFIX + "31";
+const CACHE = CACHE_PREFIX + "36";
 const ENTRY = new URL("index.html", BASE);
 const FILES = [
   "index.html", "tower.css", "tower.mjs", "rules.mjs", "questions.mjs", "dungeon.mjs", "monsters.webp", "kanji-rounds.mjs", "offline-client.mjs",

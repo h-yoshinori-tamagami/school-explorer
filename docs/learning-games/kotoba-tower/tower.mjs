@@ -84,7 +84,7 @@ function stopEffects() {
 }
 
 function setMusic() {
-  const target = { doors: "stage-explore.wav", review: "stage-review.wav", boss: "guardian-battle.wav", midboss: "guardian-battle.wav" }[view];
+  const target = { menu: "stage-explore.wav", doors: "stage-explore.wav", review: "stage-review.wav", boss: "guardian-battle.wav", midboss: "guardian-battle.wav" }[view];
   if (!soundOn || !target) {
     audio.pause();
     audio.removeAttribute("src");
@@ -565,6 +565,13 @@ function outcome() {
         : '<button data-action="retry">番人にもう一度いどむ</button>'}
     </div>
     <div class="utility-actions"><button class="secondary" data-action="collection">もちもの・きろく</button><button class="secondary" data-action="bestiary">モンスターずかん</button></div>
+    ${won ? `<aside class="callout" aria-labelledby="kanji-book-title">
+      <p class="meta">広告 · おうちの方へ</p>
+      <h3 id="kanji-book-title">マイクラ好きの小学生に。書く練習も、冒険しながら。</h3>
+      <h4 class="kanji-book-name">マインクラフトでおぼえる 小学漢字 全1026字</h4>
+      <a class="button" href="https://link.amazon/B08NFY3uP" target="_blank" rel="sponsored noopener">Amazonで見る（広告）</a>
+      <p class="meta">Amazonのアソシエイトとして、中受AI先生は適格販売により収入を得ています。</p>
+    </aside>` : ""}
     <p id="share-status" class="meta" role="status">${storageFailed ? "このブラウザにきろくをほぞんできませんでした。" : ""}</p>
   </section>`;
 }
@@ -731,7 +738,7 @@ home.addEventListener("click", () => {
 sound.addEventListener("click", () => {
   soundOn = !soundOn;
   sound.setAttribute("aria-checked", String(soundOn));
-  document.getElementById("sound-label").textContent = soundOn ? "音 オン" : "音 オフ";
+  document.getElementById("sound-label").textContent = soundOn ? "オン" : "オフ";
   void sfx.setEnabled(soundOn);
   setMusic();
 });

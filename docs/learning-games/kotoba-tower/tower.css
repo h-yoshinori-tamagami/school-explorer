@@ -100,7 +100,20 @@ footer { text-align: center; padding: .25rem .8rem 1rem; }
 }
 .playing .brand, .playing footer { display: none; }
 .playing h1 { font-size: clamp(1rem, 5vw, 1.35rem); letter-spacing: 0; margin: 0; }
-.playing .toolbar { gap: .25rem; flex-wrap: nowrap; }
+.toolbar { justify-content: flex-end; }
+/* The menu puts the switch beside the title; other screens can show the back button. */
+.top:has(#home[hidden]) {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  justify-content: center;
+  align-items: center;
+  gap: .35rem .7rem;
+  padding-inline: .5rem;
+}
+.top:has(#home[hidden]) .brand { grid-column: 1 / -1; }
+.top:has(#home[hidden]) h1 { margin: 0; font-size: clamp(1.2rem, 6vw, 1.75rem); }
+.top:has(#home[hidden]) #sound { font-size: .875rem; padding-inline: .45rem; }
+.playing .toolbar { gap: .25rem; flex-wrap: nowrap; margin-inline-start: auto; }
 .playing .toolbar button { padding: .25rem .4rem; font-size: .78rem; }
 .playing #game {
   display: grid;
@@ -337,7 +350,11 @@ footer .button, footer button { margin: .22rem .12rem; }
 .playing .toolbar button, .question-heading button { font-size: .9375rem; }
 .playing .choices { max-height: none; }
 .paper p, .guide-list { line-height: 1.5; }
-#sound { display: inline-flex; gap: .3rem; align-items: center; }
+#sound { display: inline-flex; gap: .3rem; align-items: center; white-space: nowrap; }
+#sound-label { min-width: 2em; text-align: start; }
+@media (max-width: 374px) {
+  .playing .toolbar button { font-size: .75rem; }
+}
 .sound-track {
   position: relative; width: 2rem; height: 1.125rem; flex: none;
   border: 1px solid #afc4bf; border-radius: 1rem; background: #263437;
@@ -439,3 +456,5 @@ footer .button, footer button { margin: .22rem .12rem; }
   to { opacity: 1; transform: translate(0) scale(1); }
 }
 @keyframes book-ink { from { opacity: 0; transform: translateY(.2rem); } }
+
+.kanji-book-name { margin: .45rem 0 .75rem; color: #512b12; font-size: 1.25rem; font-weight: 850; line-height: 1.4; }
