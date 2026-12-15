@@ -14845,7 +14845,7 @@
           "capacity": null,
           "sapix_score": 54,
           "yotsuya_score": 62,
-          "nichinoken_score": 64,
+          "nichinoken_score": 62,
           "exam_start_at": "2027-02-01T08:30:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-01T22:30:00",
@@ -21467,7 +21467,7 @@
           "capacity": null,
           "sapix_score": 36,
           "yotsuya_score": 50,
-          "nichinoken_score": 49,
+          "nichinoken_score": 51,
           "exam_start_at": "2027-02-03T08:30:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -46280,7 +46280,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 47,
-          "nichinoken_score": 47,
+          "nichinoken_score": 48,
           "exam_start_at": "2027-02-03T09:00:00",
           "exam_end_at": "2027-02-03T12:20:00",
           "result_announced_at": null,
@@ -69518,7 +69518,7 @@
           "capacity": null,
           "sapix_score": 55,
           "yotsuya_score": 63,
-          "nichinoken_score": 64,
+          "nichinoken_score": 63,
           "exam_start_at": "2027-02-01T08:35:00",
           "exam_end_at": "2027-02-01T12:25:00",
           "result_announced_at": "2027-02-01T21:00:00",
@@ -69614,7 +69614,7 @@
           "capacity": null,
           "sapix_score": 57,
           "yotsuya_score": 63,
-          "nichinoken_score": 64,
+          "nichinoken_score": 65,
           "exam_start_at": "2027-02-02T08:35:00",
           "exam_end_at": "2027-02-02T12:25:00",
           "result_announced_at": "2027-02-02T21:00:00",
@@ -78873,11 +78873,11 @@
           "exam_date": "01-16",
           "exam_time_period": "AM",
           "exam_type": "A方式",
-          "target_gender": "男女",
+          "target_gender": "男子",
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 42,
-          "nichinoken_score": 44,
+          "nichinoken_score": 40,
           "exam_start_at": "2027-01-16T08:40:00",
           "exam_end_at": null,
           "result_announced_at": "2027-01-17T15:00:00",
@@ -78990,6 +78990,130 @@
             }
           },
           "id": 402,
+          "school_id": 119
+        },
+        {
+          "exam_year": 2027,
+          "exam_date": "01-16",
+          "exam_time_period": "AM",
+          "exam_type": "A方式",
+          "target_gender": "女子",
+          "capacity": null,
+          "sapix_score": 0,
+          "yotsuya_score": 42,
+          "nichinoken_score": 44,
+          "exam_start_at": "2027-01-16T08:40:00",
+          "exam_end_at": null,
+          "result_announced_at": "2027-01-17T15:00:00",
+          "enrollment_deadline_at": "2027-01-19T16:00:00",
+          "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+          "verified_at": "2026-11-16",
+          "exam_time_note": null,
+          "result_announcement_note": null,
+          "enrollment_deadline_note": null,
+          "actual_exam_date": "2027-01-16",
+          "official_exam_key": null,
+          "application_start_at": null,
+          "application_deadline_at": null,
+          "assembly_at": null,
+          "exam_subjects": "国語（50分）・算数（50分）・理科（50分）",
+          "venues": "啓明学院",
+          "eligibility_note": "2027年3月小学校卒業見込みの者",
+          "application_note": null,
+          "official_details": {
+            "identity_match_note": "正式募集要項PDFでA方式を確認。既存ID 402は日付・方式が一致するため維持。公式PDFには別表で国内帰国生入試が示されるため一般方式と区別。",
+            "milestones": [
+              {
+                "kind": "application_start",
+                "date": "2026-12-01",
+                "at": null,
+                "condition": null,
+                "note": "Web出願情報の入力開始（開始時刻の記載なし）",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.2 出願期間 Web入力開始"
+              },
+              {
+                "kind": "application_deadline",
+                "date": "2027-01-06",
+                "at": null,
+                "condition": null,
+                "note": "Web入力および検定料入金の期限（時刻の記載なし）",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.2 出願期間 Web入力・検定料入金"
+              },
+              {
+                "kind": "application_deadline",
+                "date": "2027-01-08",
+                "at": "2027-01-08T16:00:00+09:00",
+                "condition": null,
+                "note": "出願書類の郵送必着期限",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.2 出願期間 郵送期限"
+              },
+              {
+                "kind": "result_announcement",
+                "date": "2027-01-17",
+                "at": "2027-01-17T16:00:00+09:00",
+                "condition": null,
+                "note": "学内掲示開始。Web発表は15時。",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.3 合格発表欄 学内掲示"
+              }
+            ],
+            "field_evidence": {
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.2 A方式・帰国生入試／B方式の見出し"
+              },
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.3 試験日時表の日付欄"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.3 試験日時表 1月16日（土）・1限8:40開始"
+              },
+              "exam_start_at": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.3 試験日時表の1限開始時刻"
+              },
+              "exam_subjects": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.3 試験日時表の科目欄"
+              },
+              "venues": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.3 試験会場欄「啓明学院」"
+              },
+              "eligibility_note": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.2 出願資格欄"
+              },
+              "target_gender": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.2 募集人員欄「男女ほぼ同数」"
+              },
+              "result_announced_at": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.3 合格発表欄 A方式 Web発表15時"
+              },
+              "enrollment_deadline_at": {
+                "status": "verified",
+                "source_url": "https://www.keimei.ed.jp/keimei_img/upload/%E5%95%93%E6%98%8E%E5%AD%A6%E9%99%A2%E4%B8%AD%E5%AD%A6%E6%A0%A1%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%852027-1.pdf",
+                "locator": "PDF p.4 入学手続き欄 A方式・帰国生入試 1月19日16時まで"
+              }
+            }
+          },
+          "id": 3444,
           "school_id": 119
         },
         {
@@ -86972,7 +87096,7 @@
           "capacity": null,
           "sapix_score": 30,
           "yotsuya_score": 40,
-          "nichinoken_score": 42,
+          "nichinoken_score": 43,
           "exam_start_at": "2027-01-10T09:00:00",
           "exam_end_at": null,
           "result_announced_at": "2027-01-10T23:00:00",
@@ -87144,7 +87268,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 39,
-          "nichinoken_score": 39,
+          "nichinoken_score": 41,
           "exam_start_at": "2027-01-11T09:00:00",
           "exam_end_at": null,
           "result_announced_at": "2027-01-11T21:00:00",
@@ -87230,7 +87354,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 39,
-          "nichinoken_score": 39,
+          "nichinoken_score": 40,
           "exam_start_at": "2027-01-12T09:00:00",
           "exam_end_at": null,
           "result_announced_at": "2027-01-12T19:00:00",
@@ -87316,7 +87440,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 39,
-          "nichinoken_score": 38,
+          "nichinoken_score": 40,
           "exam_start_at": "2027-01-18T09:00:00",
           "exam_end_at": null,
           "result_announced_at": "2027-01-18T17:00:00",
@@ -89712,7 +89836,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 38,
-          "nichinoken_score": 41,
+          "nichinoken_score": 35,
           "exam_start_at": "2027-01-11T15:05:00",
           "exam_end_at": null,
           "result_announced_at": "2027-01-11T23:00:00",
@@ -116898,7 +117022,7 @@
           "capacity": null,
           "sapix_score": 60,
           "yotsuya_score": 67,
-          "nichinoken_score": 68,
+          "nichinoken_score": 67,
           "exam_start_at": "2027-02-01T08:30:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-02T11:00:00",
@@ -118137,7 +118261,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 37,
-          "nichinoken_score": 38,
+          "nichinoken_score": 42,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-02-03T19:00:00",
@@ -172205,11 +172329,11 @@
           "exam_date": "02-03",
           "exam_time_period": "AM",
           "exam_type": "入学試験（一次・二次）",
-          "target_gender": "男女",
+          "target_gender": "男子",
           "capacity": null,
           "sapix_score": 58,
           "yotsuya_score": 65,
-          "nichinoken_score": 66,
+          "nichinoken_score": 65,
           "exam_start_at": "2027-02-03T09:05:00",
           "exam_end_at": "2027-02-03T12:30:00",
           "result_announced_at": "2027-02-06T15:00:00",
@@ -182509,7 +182633,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 38,
-          "nichinoken_score": 40,
+          "nichinoken_score": 42,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -182619,7 +182743,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 40,
-          "nichinoken_score": 44,
+          "nichinoken_score": 45,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -186592,11 +186716,11 @@
           "exam_date": "02-01",
           "exam_time_period": "AM",
           "exam_type": "第1回入試",
-          "target_gender": "男女",
+          "target_gender": "男子",
           "capacity": null,
           "sapix_score": 32,
           "yotsuya_score": 43,
-          "nichinoken_score": 43,
+          "nichinoken_score": 40,
           "exam_start_at": "2027-02-01T08:40:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -186689,6 +186813,106 @@
         },
         {
           "exam_year": 2027,
+          "exam_date": "02-01",
+          "exam_time_period": "AM",
+          "exam_type": "第1回入試",
+          "target_gender": "女子",
+          "capacity": null,
+          "sapix_score": 32,
+          "yotsuya_score": 43,
+          "nichinoken_score": 43,
+          "exam_start_at": "2027-02-01T08:40:00",
+          "exam_end_at": null,
+          "result_announced_at": null,
+          "enrollment_deadline_at": "2027-02-03T12:00:00",
+          "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+          "verified_at": "2026-11-17",
+          "exam_time_note": "2科は11:00退室、4科は11:50終了。",
+          "result_announcement_note": null,
+          "enrollment_deadline_note": "正午（厳守）",
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": null,
+          "application_start_at": "2027-01-10T00:00:00",
+          "application_deadline_at": "2027-01-31T12:00:00",
+          "assembly_at": "2027-02-01T08:20:00",
+          "exam_subjects": "2科（国語・算数）または4科（国語・算数・社会・理科）",
+          "venues": null,
+          "eligibility_note": "2027年3月小学校卒業見込みの者",
+          "application_note": null,
+          "official_details": {
+            "field_evidence": {
+              "target_gender": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）募集人数の男子・女子欄"
+              },
+              "eligibility_note": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）出願資格「2027年3月小学校卒業見込みの者」"
+              },
+              "application_start_at": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）Web出願「出願開始 2027年1月10日0:00〜」"
+              },
+              "assembly_at": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.3（印刷p.2）試験日2月1日・3日の時程「8:20 集合」"
+              },
+              "exam_start_at": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.3（印刷p.2）時程「8:40〜9:30 筆記試験（国語）」"
+              },
+              "exam_subjects": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）試験科目「2教科もしくは4教科」"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）入試区分「第1回入試」"
+              },
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）試験日「2027年2月1日」第1回"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.3（印刷p.2）2月1日試験時程"
+              },
+              "application_deadline_at": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）第1回出願締切「2027年1月31日12:00」"
+              },
+              "enrollment_deadline_at": {
+                "status": "verified",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）第1回入学手続「2027年2月3日12:00正午」"
+              }
+            },
+            "milestones": [
+              {
+                "kind": "result_announcement",
+                "date": "2027-02-01",
+                "at": null,
+                "note": "20:00頃",
+                "source_url": "https://www.nichidai2.ac.jp/files/co/pdf/2026_PDF%20/2026_jhs_admission_guidelines.pdf",
+                "locator": "PDF p.2（印刷p.1）第1回合格発表"
+              }
+            ]
+          },
+          "id": 3445,
+          "school_id": 294
+        },
+        {
+          "exam_year": 2027,
           "exam_date": "02-03",
           "exam_time_period": "AM",
           "exam_type": "第2回入試",
@@ -186696,7 +186920,7 @@
           "capacity": null,
           "sapix_score": 34,
           "yotsuya_score": 46,
-          "nichinoken_score": 44,
+          "nichinoken_score": 45,
           "exam_start_at": "2027-02-03T08:40:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -187877,7 +188101,7 @@
           "capacity": null,
           "sapix_score": 37,
           "yotsuya_score": 48,
-          "nichinoken_score": 46,
+          "nichinoken_score": 47,
           "exam_start_at": "2027-02-03T08:50:00",
           "exam_end_at": "2027-02-03T12:10:00",
           "result_announced_at": "2027-02-03T22:00:00",
@@ -190734,7 +190958,7 @@
           "capacity": null,
           "sapix_score": 36,
           "yotsuya_score": 45,
-          "nichinoken_score": 44,
+          "nichinoken_score": 46,
           "exam_start_at": "2027-02-01T08:30:00",
           "exam_end_at": "2027-02-01T11:55:00",
           "result_announced_at": "2027-02-01T21:30:00",
@@ -193887,7 +194111,7 @@
           "capacity": null,
           "sapix_score": 58,
           "yotsuya_score": 65,
-          "nichinoken_score": 67,
+          "nichinoken_score": 63,
           "exam_start_at": "2027-02-01T08:30:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-03T13:00:00",
@@ -194980,7 +195204,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 39,
-          "nichinoken_score": 38,
+          "nichinoken_score": 40,
           "exam_start_at": "2027-01-10T09:20:00",
           "exam_end_at": "2027-01-10T12:20:00",
           "result_announced_at": "2027-01-10T21:00:00",
@@ -195172,7 +195396,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 39,
-          "nichinoken_score": 37,
+          "nichinoken_score": 41,
           "exam_start_at": "2027-01-11T09:20:00",
           "exam_end_at": "2027-01-11T12:20:00",
           "result_announced_at": "2027-01-11T21:00:00",
@@ -198363,11 +198587,11 @@
           "exam_date": "02-02",
           "exam_time_period": "AM",
           "exam_type": "第1回",
-          "target_gender": "男女",
+          "target_gender": "男子",
           "capacity": null,
           "sapix_score": 55,
           "yotsuya_score": 61,
-          "nichinoken_score": 64,
+          "nichinoken_score": 61,
           "exam_start_at": "2027-02-02T08:30:00",
           "exam_end_at": "2027-02-02T12:30:00",
           "result_announced_at": "2027-02-02T22:00:00",
@@ -198465,14 +198689,119 @@
         },
         {
           "exam_year": 2027,
+          "exam_date": "02-02",
+          "exam_time_period": "AM",
+          "exam_type": "第1回",
+          "target_gender": "女子",
+          "capacity": null,
+          "sapix_score": 55,
+          "yotsuya_score": 61,
+          "nichinoken_score": 64,
+          "exam_start_at": "2027-02-02T08:30:00",
+          "exam_end_at": "2027-02-02T12:30:00",
+          "result_announced_at": "2027-02-02T22:00:00",
+          "enrollment_deadline_at": "2027-02-08T15:00:00",
+          "source_url": "https://www.meiji.ac.jp/ko_chu/admission/info_jr.html",
+          "verified_at": "2026-11-11",
+          "exam_time_note": "集合8:15、学力検査開始8:30、4教科終了12:30。",
+          "result_announcement_note": "合否照会は2月2日22:00から2月8日16:00まで（予定）。",
+          "enrollment_deadline_note": "第一次手続は2月8日15:00まで。第二次手続日は2月20日または2月27日（学校指定）。",
+          "actual_exam_date": "2027-02-02",
+          "official_exam_key": null,
+          "application_start_at": "2027-01-10T00:00:00",
+          "application_deadline_at": "2027-01-25T15:00:00",
+          "assembly_at": "2027-02-02T08:15:00",
+          "exam_subjects": "国語・算数・理科・社会",
+          "venues": "本校校舎",
+          "eligibility_note": "2027年3月に小学校卒業見込みで、保護者とともに通学可能な者",
+          "application_note": null,
+          "official_details": {
+            "field_evidence": {
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「1 入試日程等一覧」入試区分列（第1回・第2回）"
+              },
+              "target_gender": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」募集対象（男子・女子）欄"
+              },
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」試験日行"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」集合時刻と試験日、印刷ページ5試験時程"
+              },
+              "exam_start_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ5「学力検査・時間割」1時限開始8:30"
+              },
+              "exam_end_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ5「学力検査・時間割」4時限終了12:30"
+              },
+              "assembly_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」集合8:15"
+              },
+              "exam_subjects": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」および印刷ページ5「学力検査・時間割」"
+              },
+              "venues": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」試験会場（学校 building）欄"
+              },
+              "eligibility_note": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「出願資格」欄"
+              },
+              "application_start_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「出願」欄の出願期間開始1月10日0:00"
+              },
+              "application_deadline_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「出願」欄の出願期間終了1月25日15:00"
+              },
+              "result_announced_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ8「合格発表」発表日時各回欄"
+              },
+              "enrollment_deadline_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ9「入学手続」第一次手続日時2月8日15:00"
+              }
+            }
+          },
+          "id": 3446,
+          "school_id": 312
+        },
+        {
+          "exam_year": 2027,
           "exam_date": "02-03",
           "exam_time_period": "AM",
           "exam_type": "第2回",
-          "target_gender": "男女",
+          "target_gender": "男子",
           "capacity": null,
           "sapix_score": 56,
           "yotsuya_score": 63,
-          "nichinoken_score": 63,
+          "nichinoken_score": 61,
           "exam_start_at": "2027-02-03T08:30:00",
           "exam_end_at": "2027-02-03T12:30:00",
           "result_announced_at": "2027-02-03T22:00:00",
@@ -198566,6 +198895,111 @@
             }
           },
           "id": 1033,
+          "school_id": 312
+        },
+        {
+          "exam_year": 2027,
+          "exam_date": "02-03",
+          "exam_time_period": "AM",
+          "exam_type": "第2回",
+          "target_gender": "女子",
+          "capacity": null,
+          "sapix_score": 56,
+          "yotsuya_score": 63,
+          "nichinoken_score": 62,
+          "exam_start_at": "2027-02-03T08:30:00",
+          "exam_end_at": "2027-02-03T12:30:00",
+          "result_announced_at": "2027-02-03T22:00:00",
+          "enrollment_deadline_at": "2027-02-08T15:00:00",
+          "source_url": "https://www.meiji.ac.jp/ko_chu/admission/info_jr.html",
+          "verified_at": "2026-11-11",
+          "exam_time_note": "集合8:15、学力検査開始8:30、4教科終了12:30。",
+          "result_announcement_note": "合否照会は2月3日22:00から2月8日16:00まで（予定）。",
+          "enrollment_deadline_note": "第一次手続は2月8日15:00まで。第二次手続日は2月20日または2月27日（学校指定）。",
+          "actual_exam_date": "2027-02-03",
+          "official_exam_key": null,
+          "application_start_at": "2027-01-10T00:00:00",
+          "application_deadline_at": "2027-01-25T15:00:00",
+          "assembly_at": "2027-02-03T08:15:00",
+          "exam_subjects": "国語・算数・理科・社会",
+          "venues": "本校校舎",
+          "eligibility_note": "2027年3月に小学校卒業見込みで、保護者とともに通学可能な者",
+          "application_note": null,
+          "official_details": {
+            "field_evidence": {
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「1 入試日程等一覧」入試区分列（第1回・第2回）"
+              },
+              "target_gender": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」募集対象（男子・女子）欄"
+              },
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」第2回試験日2月3日"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」集合時刻と試験日、印刷ページ5試験時程"
+              },
+              "exam_start_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ5「学力検査・時間割」1時限開始8:30"
+              },
+              "exam_end_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ5「学力検査・時間割」4時限終了12:30"
+              },
+              "assembly_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」第2回集合8:15"
+              },
+              "exam_subjects": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」および印刷ページ5「学力検査・時間割」"
+              },
+              "venues": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「入試日程等一覧」試験会場（学校 building）欄"
+              },
+              "eligibility_note": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「出願資格」欄"
+              },
+              "application_start_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「出願」欄の出願期間開始1月10日0:00"
+              },
+              "application_deadline_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ2「出願」欄の出願期間終了1月25日15:00"
+              },
+              "result_announced_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ8「合格発表」第2回の2月3日22:00（予定）"
+              },
+              "enrollment_deadline_at": {
+                "status": "verified",
+                "source_url": "https://www.meiji.ac.jp/ko_chu/contact/ujnu1b00000000k6-att/a1788759837988.pdf",
+                "locator": "PDF 印刷ページ9「入学手続」第一次手続日時2月8日15:00"
+              }
+            }
+          },
+          "id": 3447,
           "school_id": 312
         }
       ],
@@ -201356,7 +201790,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 46,
-          "nichinoken_score": 44,
+          "nichinoken_score": 45,
           "exam_start_at": "2027-02-02T08:50:00",
           "exam_end_at": "2027-02-02T12:30:00",
           "result_announced_at": "2027-02-02T19:00:00",
@@ -201451,7 +201885,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 46,
-          "nichinoken_score": 44,
+          "nichinoken_score": 45,
           "exam_start_at": "2027-02-04T08:50:00",
           "exam_end_at": "2027-02-04T12:30:00",
           "result_announced_at": "2027-02-04T19:00:00",
@@ -207354,7 +207788,7 @@
           "capacity": null,
           "sapix_score": 43,
           "yotsuya_score": 46,
-          "nichinoken_score": 44,
+          "nichinoken_score": 47,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -243687,7 +244121,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 50,
-          "nichinoken_score": 47,
+          "nichinoken_score": 49,
           "exam_start_at": "2027-02-01T08:50:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-01T19:00:00",
@@ -254055,7 +254489,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 34,
-          "nichinoken_score": 34,
+          "nichinoken_score": 35,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-01-18T10:00:00",
@@ -256278,7 +256712,7 @@
           "capacity": null,
           "sapix_score": 57,
           "yotsuya_score": 65,
-          "nichinoken_score": 68,
+          "nichinoken_score": 66,
           "exam_start_at": "2027-02-01T08:30:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -264335,7 +264769,7 @@
           "capacity": null,
           "sapix_score": 58,
           "yotsuya_score": 64,
-          "nichinoken_score": 64,
+          "nichinoken_score": 65,
           "exam_start_at": "2027-02-02T08:45:00",
           "exam_end_at": "2027-02-02T12:05:00",
           "result_announced_at": "2027-02-02T21:00:00",
@@ -266715,7 +267149,7 @@
           "capacity": null,
           "sapix_score": 57,
           "yotsuya_score": 64,
-          "nichinoken_score": 65,
+          "nichinoken_score": 64,
           "exam_start_at": "2027-02-03T08:40:00",
           "exam_end_at": "2027-02-03T12:40:00",
           "result_announced_at": "2027-02-04T09:00:00",
@@ -269262,7 +269696,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 38,
-          "nichinoken_score": 35,
+          "nichinoken_score": 37,
           "exam_start_at": "2027-01-10T09:20:00",
           "exam_end_at": null,
           "result_announced_at": "2027-01-10T20:00:00",
@@ -277541,7 +277975,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 44,
-          "nichinoken_score": 42,
+          "nichinoken_score": 44,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -280380,7 +280814,7 @@
           "capacity": null,
           "sapix_score": 64,
           "yotsuya_score": 70,
-          "nichinoken_score": 70,
+          "nichinoken_score": 69,
           "exam_start_at": "2027-01-22T09:00:00",
           "exam_end_at": "2027-01-22T14:00:00",
           "result_announced_at": "2027-01-24T14:00:00",
@@ -281172,7 +281606,7 @@
           "capacity": null,
           "sapix_score": 64,
           "yotsuya_score": 68,
-          "nichinoken_score": 70,
+          "nichinoken_score": 69,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -290227,7 +290661,7 @@
           "capacity": null,
           "sapix_score": 38,
           "yotsuya_score": 49,
-          "nichinoken_score": 48,
+          "nichinoken_score": 49,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-02-01T20:00:00",
@@ -290901,7 +291335,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 38,
-          "nichinoken_score": 39,
+          "nichinoken_score": 41,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-01-11T22:00:00",
@@ -290987,7 +291421,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 37,
-          "nichinoken_score": 36,
+          "nichinoken_score": 38,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-01-12T20:00:00",
@@ -291073,7 +291507,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 36,
-          "nichinoken_score": 35,
+          "nichinoken_score": 37,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-01-17T19:00:00",
@@ -292117,7 +292551,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 36,
-          "nichinoken_score": 38,
+          "nichinoken_score": 42,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -296631,7 +297065,7 @@
           "capacity": null,
           "sapix_score": 52,
           "yotsuya_score": 61,
-          "nichinoken_score": 62,
+          "nichinoken_score": 61,
           "exam_start_at": "2027-02-02T08:30:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-02T20:00:00",
@@ -300867,7 +301301,7 @@
           "capacity": null,
           "sapix_score": 38,
           "yotsuya_score": 48,
-          "nichinoken_score": 47,
+          "nichinoken_score": 48,
           "exam_start_at": "2027-02-02T08:50:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-02T20:00:00",
@@ -306780,7 +307214,7 @@
           "capacity": null,
           "sapix_score": 51,
           "yotsuya_score": 62,
-          "nichinoken_score": 63,
+          "nichinoken_score": 62,
           "exam_start_at": "2027-02-03T09:35:00",
           "exam_end_at": "2027-02-03T11:40:00",
           "result_announced_at": "2027-02-10T10:00:00",
@@ -318963,7 +319397,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 42,
-          "nichinoken_score": 40,
+          "nichinoken_score": 41,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -324907,7 +325341,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 36,
-          "nichinoken_score": 36,
+          "nichinoken_score": 37,
           "exam_start_at": "2027-02-03T09:00:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-03T14:30:00",
@@ -328818,7 +329252,7 @@
           "capacity": null,
           "sapix_score": 31,
           "yotsuya_score": 45,
-          "nichinoken_score": 43,
+          "nichinoken_score": 45,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-01-10T20:00:00",
@@ -329142,7 +329576,7 @@
           "capacity": null,
           "sapix_score": 32,
           "yotsuya_score": 44,
-          "nichinoken_score": 37,
+          "nichinoken_score": 43,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-01-11T20:00:00",
@@ -332969,7 +333403,7 @@
           "capacity": null,
           "sapix_score": 66,
           "yotsuya_score": 70,
-          "nichinoken_score": 70,
+          "nichinoken_score": 69,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-02-03T09:00:00",
@@ -335057,7 +335491,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 37,
-          "nichinoken_score": 36,
+          "nichinoken_score": 37,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -338473,7 +338907,7 @@
           "capacity": null,
           "sapix_score": 56,
           "yotsuya_score": 64,
-          "nichinoken_score": 63,
+          "nichinoken_score": 64,
           "exam_start_at": "2027-02-04T08:30:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -357163,7 +357597,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 38,
-          "nichinoken_score": 43,
+          "nichinoken_score": 42,
           "exam_start_at": "2027-02-01T08:50:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -358191,7 +358625,7 @@
           "capacity": null,
           "sapix_score": 31,
           "yotsuya_score": 43,
-          "nichinoken_score": 44,
+          "nichinoken_score": 45,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -369810,7 +370244,7 @@
           "capacity": null,
           "sapix_score": 35,
           "yotsuya_score": 44,
-          "nichinoken_score": 44,
+          "nichinoken_score": 47,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -369866,7 +370300,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 43,
-          "nichinoken_score": 44,
+          "nichinoken_score": 45,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": null,
@@ -378940,7 +379374,7 @@
           "capacity": null,
           "sapix_score": 0,
           "yotsuya_score": 40,
-          "nichinoken_score": 36,
+          "nichinoken_score": 38,
           "exam_start_at": "2027-01-14T09:50:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -383873,7 +384307,7 @@
           "capacity": null,
           "sapix_score": 58,
           "yotsuya_score": 66,
-          "nichinoken_score": 66,
+          "nichinoken_score": 65,
           "exam_start_at": "2027-02-01T08:30:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -384845,7 +385279,7 @@
           "capacity": null,
           "sapix_score": 51,
           "yotsuya_score": 61,
-          "nichinoken_score": 61,
+          "nichinoken_score": 59,
           "exam_start_at": "2027-02-02T08:50:00",
           "exam_end_at": "2027-02-02T12:20:00",
           "result_announced_at": null,
@@ -384969,7 +385403,7 @@
           "capacity": null,
           "sapix_score": 53,
           "yotsuya_score": 64,
-          "nichinoken_score": 61,
+          "nichinoken_score": 62,
           "exam_start_at": "2027-02-02T08:50:00",
           "exam_end_at": "2027-02-02T12:20:00",
           "result_announced_at": null,
@@ -393691,7 +394125,7 @@
           "capacity": null,
           "sapix_score": 49,
           "yotsuya_score": 60,
-          "nichinoken_score": 60,
+          "nichinoken_score": 59,
           "exam_start_at": "2027-02-01T08:40:00",
           "exam_end_at": null,
           "result_announced_at": null,
@@ -393788,7 +394222,7 @@
           "capacity": null,
           "sapix_score": 51,
           "yotsuya_score": 61,
-          "nichinoken_score": 63,
+          "nichinoken_score": 62,
           "exam_start_at": "2027-02-05T08:40:00",
           "exam_end_at": null,
           "result_announced_at": "2027-02-06T09:00:00",
@@ -394759,7 +395193,7 @@
           "capacity": null,
           "sapix_score": 54,
           "yotsuya_score": 63,
-          "nichinoken_score": 63,
+          "nichinoken_score": 62,
           "exam_start_at": null,
           "exam_end_at": null,
           "result_announced_at": "2027-02-03T07:00:00",
@@ -400974,7 +401408,7 @@
           "capacity": null,
           "sapix_score": 52,
           "yotsuya_score": 62,
-          "nichinoken_score": 63,
+          "nichinoken_score": 62,
           "exam_start_at": "2027-02-01T08:30:00",
           "exam_end_at": "2027-02-01T12:20:00",
           "result_announced_at": "2027-02-02T11:00:00",
