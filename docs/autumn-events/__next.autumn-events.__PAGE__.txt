@@ -2,5 +2,5 @@
 2:I[2739,["6831","static/chunks/6831-99d0df76fc2e141a.js","689","static/chunks/689-62d3913b545e45c7.js","5197","static/chunks/app/autumn-events/page-b9ab09de9548c9a3.js"],"AutumnEventsPage"]
 3:I[1091,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"A1mNdp73Cow8lu27js4Xi"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"UecNYUALOK0QdMUtaPQmE"}
 5:null
