@@ -376998,7 +376998,7 @@
       "official_name": "開智日本橋学園中学・高等学校",
       "gender_type": "共学",
       "establishment_type": "私立",
-      "address": "中央区日本橋馬喰町２－７－６",
+      "address": "東京都中央区日本橋馬喰町２－７－６",
       "nearest_station_1": "浅草橋",
       "nearest_station_2": "馬喰町",
       "nearest_station_3": "馬喰横山",
@@ -377383,7 +377383,7 @@
           "exam_date": "02-02",
           "exam_time_period": "PM",
           "exam_type": "第2回入試",
-          "target_gender": null,
+          "target_gender": "男女",
           "capacity": null,
           "sapix_score": 51,
           "yotsuya_score": 59,
@@ -377393,7 +377393,7 @@
           "result_announced_at": null,
           "enrollment_deadline_at": null,
           "source_url": "https://kng.ed.jp/wp-content/uploads/2026/10/20261023.pdf",
-          "verified_at": "2026-11-18",
+          "verified_at": "2026-12-19",
           "exam_time_note": "LC2科は14:40–16:35、DLC4科は14:40–17:50。",
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
@@ -377442,6 +377442,11 @@
                 "status": "verified",
                 "source_url": "https://kng.ed.jp/wp-content/uploads/2026/10/20261023.pdf",
                 "locator": "PDF p.4（印刷p.1）「入試概要」表の該当回・試験科目/時間欄。"
+              },
+              "target_gender": {
+                "status": "verified",
+                "source_url": "https://kng.ed.jp/wp-content/uploads/2026/10/20261023.pdf",
+                "locator": "2027年度生徒募集要項［一般入試］PDF 4ページ目（印刷p.1）「1.入試概要」の出願資格・募集定員「男女130名」と日程表「第2回入試」行（2月2日14:30集合）。"
               }
             },
             "identity_match_note": "公式2027年度要項の回次・日付・時間帯と既存ID2308の行を照合し、同一日程として対応。"
