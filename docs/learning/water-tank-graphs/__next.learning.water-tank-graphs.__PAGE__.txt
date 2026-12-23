@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[5799,["6831","static/chunks/6831-99d0df76fc2e141a.js","689","static/chunks/689-c634a1c2661713bc.js","6538","static/chunks/app/learning/water-tank-graphs/page-4170f7363376c8a8.js"],"ArticleHeader"]
-3:I[2118,["6831","static/chunks/6831-99d0df76fc2e141a.js","689","static/chunks/689-c634a1c2661713bc.js","6538","static/chunks/app/learning/water-tank-graphs/page-4170f7363376c8a8.js"],"WaterTankGraphsLesson"]
+2:I[5799,["6831","static/chunks/6831-99d0df76fc2e141a.js","9858","static/chunks/9858-33374afb0540c633.js","6538","static/chunks/app/learning/water-tank-graphs/page-931887631fc4dd2d.js"],"ArticleHeader"]
+3:I[2118,["6831","static/chunks/6831-99d0df76fc2e141a.js","9858","static/chunks/9858-33374afb0540c633.js","6538","static/chunks/app/learning/water-tank-graphs/page-931887631fc4dd2d.js"],"WaterTankGraphsLesson"]
 4:I[1091,[],"OutletBoundary"]
 5:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[var(--color-page)]","children":[["$","$L2",null,{}],["$","$L3",null,{}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"hMFCBhEfSfhGglYW2CrI0"}
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[var(--color-page)]","children":[["$","$L2",null,{}],["$","$L3",null,{}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"FEQm43gmg4kdtplow5omO"}
 6:null
