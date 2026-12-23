@@ -3,5 +3,5 @@
 3:I[6337,["6831","static/chunks/6831-99d0df76fc2e141a.js","689","static/chunks/689-c634a1c2661713bc.js","7957","static/chunks/app/learning/cube-cross-sections/page-029df0067efee31b.js"],"CubeCrossSectionsLesson"]
 4:I[1091,[],"OutletBoundary"]
 5:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[var(--color-page)]","children":[["$","$L2",null,{}],["$","$L3",null,{}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ZuhgYGhUf3q8U-7ZiONIw"}
+0:{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"min-h-screen bg-[var(--color-page)]","children":[["$","$L2",null,{}],["$","$L3",null,{}]]}],null,["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"hMFCBhEfSfhGglYW2CrI0"}
 6:null
