@@ -35,7 +35,7 @@
           "exam_year": 2027,
           "exam_date": "02-03",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 入学検定",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 0,
@@ -45,13 +45,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-03",
+          "official_exam_key": "general-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -59,7 +59,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+                "locator": "PDF 1–2枚目 募集人員・5.入学検定、集合7:50～8:20"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+                "locator": "PDF 1–2枚目 募集人員・5.入学検定、集合7:50～8:20"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+                "locator": "PDF 1–2枚目 募集人員・5.入学検定、集合7:50～8:20"
+              }
+            }
+          },
           "id": 1,
           "school_id": 1
         },
@@ -67,7 +86,7 @@
           "exam_year": 2027,
           "exam_date": "02-03",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 入学検定",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 53,
@@ -77,13 +96,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-03",
+          "official_exam_key": "general-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -91,7 +110,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+                "locator": "PDF 1–2枚目 募集人員・5.入学検定、集合7:50～8:20"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+                "locator": "PDF 1–2枚目 募集人員・5.入学検定、集合7:50～8:20"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.fz.ocha.ac.jp/ft/menu/ao/d017076_d/fil/ippan.pdf",
+                "locator": "PDF 1–2枚目 募集人員・5.入学検定、集合7:50～8:20"
+              }
+            }
+          },
           "id": 2,
           "school_id": 1
         }
@@ -61463,9 +61501,9 @@
       "exam_schedules": [
         {
           "exam_year": 2027,
-          "exam_date": "12-22",
+          "exam_date": "12-20",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "入学者選抜",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 0,
@@ -61475,13 +61513,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://hokutoed.main.jp/koryojhs/%E5%AD%A6%E6%A0%A1%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%85%A5%E5%AD%A6%E9%81%B8%E6%8A%9C-%E5%85%A5%E5%AD%A6%E8%AA%AC%E6%98%8E%E4%BC%9A%E7%AD%89%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2026-12-20",
+          "official_exam_key": "regular-selection",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -61489,7 +61527,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://hokutoed.main.jp/koryojhs/%E5%AD%A6%E6%A0%A1%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%85%A5%E5%AD%A6%E9%81%B8%E6%8A%9C-%E5%85%A5%E5%AD%A6%E8%AA%AC%E6%98%8E%E4%BC%9A%E7%AD%89%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+                "locator": "令和９年度入学者選抜に関わる連絡 12月18日現在の実施日・点呼8:50"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://hokutoed.main.jp/koryojhs/%E5%AD%A6%E6%A0%A1%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%85%A5%E5%AD%A6%E9%81%B8%E6%8A%9C-%E5%85%A5%E5%AD%A6%E8%AA%AC%E6%98%8E%E4%BC%9A%E7%AD%89%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+                "locator": "令和９年度入学者選抜に関わる連絡 12月18日現在の実施日・点呼8:50"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://hokutoed.main.jp/koryojhs/%E5%AD%A6%E6%A0%A1%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%85%A5%E5%AD%A6%E9%81%B8%E6%8A%9C-%E5%85%A5%E5%AD%A6%E8%AA%AC%E6%98%8E%E4%BC%9A%E7%AD%89%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+                "locator": "令和９年度入学者選抜に関わる連絡 12月18日現在の実施日・点呼8:50"
+              }
+            }
+          },
           "id": 304,
           "school_id": 90
         }
@@ -158324,7 +158381,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "３回",
+          "exam_type": "一般 第3回（本科）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 57,
@@ -158334,13 +158391,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "general-3-honka",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -158348,7 +158405,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              }
+            }
+          },
           "id": 848,
           "school_id": 243
         },
@@ -158483,7 +158559,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "PM",
-          "exam_type": "ＩＳＧ１回",
+          "exam_type": "一般 第2回（インターナショナルSG）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 61,
@@ -158493,13 +158569,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-2-sg",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -158507,7 +158583,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第2回と集合15:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第2回と集合15:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第2回と集合15:30"
+              }
+            }
+          },
           "id": 2294,
           "school_id": 243
         },
@@ -158515,7 +158610,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "PM",
-          "exam_type": "２回",
+          "exam_type": "一般 第2回（本科）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 59,
@@ -158525,13 +158620,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-2-honka",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -158539,7 +158634,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第2回と集合15:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第2回と集合15:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第2回と集合15:30"
+              }
+            }
+          },
           "id": 2295,
           "school_id": 243
         },
@@ -158547,7 +158661,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 第1回（本科）",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 58,
@@ -158557,13 +158671,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-1-honka-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -158571,7 +158685,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第1回と集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第1回と集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第1回と集合8:30"
+              }
+            }
+          },
           "id": 2341,
           "school_id": 243
         },
@@ -158579,7 +158712,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 第1回（本科）",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 58,
@@ -158589,13 +158722,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-1-honka-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -158603,7 +158736,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第1回と集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第1回と集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第1回と集合8:30"
+              }
+            }
+          },
           "id": 2342,
           "school_id": 243
         },
@@ -158611,7 +158763,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "ＩＳＧ２回",
+          "exam_type": "一般 第3回（インターナショナルSG）",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 58,
@@ -158621,13 +158773,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "general-3-sg-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -158635,7 +158787,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              }
+            }
+          },
           "id": 2345,
           "school_id": 243
         },
@@ -158643,7 +158814,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "ＩＳＧ２回",
+          "exam_type": "一般 第3回（インターナショナルSG）",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 58,
@@ -158653,13 +158824,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "general-3-sg-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -158667,7 +158838,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.hiroogakuen.ed.jp/junior/2027bosyuyoko_info.pdf",
+                "locator": "PDF 4枚目 一般入試 第3回と集合8:30"
+              }
+            }
+          },
           "id": 2346,
           "school_id": 243
         },
@@ -174123,7 +174313,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 第1回",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 38,
@@ -174133,13 +174323,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-1-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -174147,7 +174337,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第1回試験・集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第1回試験・集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第1回試験・集合8:30"
+              }
+            }
+          },
           "id": 901,
           "school_id": 274
         },
@@ -174155,7 +174364,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 第1回",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 39,
@@ -174165,13 +174374,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-1-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -174179,7 +174388,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第1回試験・集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第1回試験・集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第1回試験・集合8:30"
+              }
+            }
+          },
           "id": 902,
           "school_id": 274
         },
@@ -174187,7 +174415,7 @@
           "exam_year": 2027,
           "exam_date": "02-03",
           "exam_time_period": "AM",
-          "exam_type": "２回",
+          "exam_type": "一般 第2回",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 39,
@@ -174197,13 +174425,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-03",
+          "official_exam_key": "general-2-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -174211,7 +174439,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第2回試験・集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第2回試験・集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第2回試験・集合8:30"
+              }
+            }
+          },
           "id": 903,
           "school_id": 274
         },
@@ -174219,7 +174466,7 @@
           "exam_year": 2027,
           "exam_date": "02-03",
           "exam_time_period": "AM",
-          "exam_type": "２回",
+          "exam_type": "一般 第2回",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 41,
@@ -174229,13 +174476,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-03",
+          "official_exam_key": "general-2-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -174243,7 +174490,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第2回試験・集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第2回試験・集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.seijogakuen.ed.jp/chukou/admissions/exam-jr/requirements/o5rm620000000exv-att/a1788223468394.pdf",
+                "locator": "PDF 2枚目 一般第2回試験・集合8:30"
+              }
+            }
+          },
           "id": 904,
           "school_id": 274
         },
@@ -247696,7 +247962,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "Ａ１国際",
+          "exam_type": "A入試（国際教養）",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 0,
@@ -247706,13 +247972,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "a-international",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -247720,7 +247986,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表A入試 午前"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表A入試 午前"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表A入試 午前"
+              }
+            }
+          },
           "id": 1316,
           "school_id": 393
         },
@@ -247728,7 +248013,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "Ａ２アカデミー",
+          "exam_type": "A入試（アカデミー）",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 0,
@@ -247738,13 +248023,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "a-academy",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -247752,7 +248037,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表A入試 午前"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表A入試 午前"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表A入試 午前"
+              }
+            }
+          },
           "id": 1317,
           "school_id": 393
         },
@@ -247760,7 +248064,7 @@
           "exam_year": 2027,
           "exam_date": "02-02",
           "exam_time_period": "AM",
-          "exam_type": "Ｃ１国際",
+          "exam_type": "C入試（国際教養）",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 0,
@@ -247770,13 +248074,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-02",
+          "official_exam_key": "c-international",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -247784,7 +248088,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表C入試 午前"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表C入試 午前"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表C入試 午前"
+              }
+            }
+          },
           "id": 1320,
           "school_id": 393
         },
@@ -247792,7 +248115,7 @@
           "exam_year": 2027,
           "exam_date": "02-02",
           "exam_time_period": "AM",
-          "exam_type": "Ｃ２アカデミー",
+          "exam_type": "C入試（アカデミー）",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 0,
@@ -247802,13 +248125,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-02",
+          "official_exam_key": "c-academy",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -247816,7 +248139,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表C入試 午前"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表C入試 午前"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.yjg.y-gakuin.ed.jp/yjg-info/wp-content/uploads/2022/08/27%E4%B8%AD%E5%AD%A6%E5%85%A5%E8%A9%A6%EF%BC%BF%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+                "locator": "PDF 1枚目 日程表C入試 午前"
+              }
+            }
+          },
           "id": 1321,
           "school_id": 393
         },
@@ -256691,7 +257033,7 @@
           "exam_year": 2027,
           "exam_date": "02-02",
           "exam_time_period": "AM",
-          "exam_type": "３回",
+          "exam_type": "第3回入試",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -256701,13 +257043,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.musashino-u.ed.jp/cms/wp-content/themes/musashino-custom/assets/images/ebook/jh-guideline2027/pageindices/index4.html",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-02",
+          "official_exam_key": "general-round-3",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -256715,7 +257057,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.musashino-u.ed.jp/cms/wp-content/themes/musashino-custom/assets/images/ebook/jh-guideline2027/pageindices/index4.html",
+                "locator": "2027年度生徒募集要項 4/13 教科型入試 第3回欄、集合8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.musashino-u.ed.jp/cms/wp-content/themes/musashino-custom/assets/images/ebook/jh-guideline2027/pageindices/index4.html",
+                "locator": "2027年度生徒募集要項 4/13 教科型入試 第3回欄、集合8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.musashino-u.ed.jp/cms/wp-content/themes/musashino-custom/assets/images/ebook/jh-guideline2027/pageindices/index4.html",
+                "locator": "2027年度生徒募集要項 4/13 教科型入試 第3回欄、集合8:30"
+              }
+            }
+          },
           "id": 1370,
           "school_id": 405
         },
@@ -261301,7 +261662,7 @@
           "exam_year": 2027,
           "exam_date": "01-17",
           "exam_time_period": "AM",
-          "exam_type": "１回医科",
+          "exam_type": "1月17日入試（医科）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -261311,13 +261672,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-17",
+          "official_exam_key": "jan17-medical",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261325,7 +261686,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1391,
           "school_id": 411
         },
@@ -261333,7 +261713,7 @@
           "exam_year": 2027,
           "exam_date": "01-17",
           "exam_time_period": "AM",
-          "exam_type": "１回東大",
+          "exam_type": "1月17日入試（東大）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -261343,13 +261723,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-17",
+          "official_exam_key": "jan17-todai",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261357,7 +261737,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1392,
           "school_id": 411
         },
@@ -261365,7 +261764,7 @@
           "exam_year": 2027,
           "exam_date": "01-17",
           "exam_time_period": "AM",
-          "exam_type": "１回難関大",
+          "exam_type": "1月17日入試（難関大）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 45,
@@ -261375,13 +261774,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-17",
+          "official_exam_key": "jan17-advanced",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261389,7 +261788,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1393,
           "school_id": 411
         },
@@ -261397,7 +261815,7 @@
           "exam_year": 2027,
           "exam_date": "01-25",
           "exam_time_period": "AM",
-          "exam_type": "２回医科",
+          "exam_type": "1月25日入試（医科）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -261407,13 +261825,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-25",
+          "official_exam_key": "jan25-medical",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261421,7 +261839,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1394,
           "school_id": 411
         },
@@ -261429,7 +261866,7 @@
           "exam_year": 2027,
           "exam_date": "01-25",
           "exam_time_period": "AM",
-          "exam_type": "２回東大",
+          "exam_type": "1月25日入試（東大）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -261439,13 +261876,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-25",
+          "official_exam_key": "jan25-todai",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261453,7 +261890,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1395,
           "school_id": 411
         },
@@ -261461,7 +261917,7 @@
           "exam_year": 2027,
           "exam_date": "01-25",
           "exam_time_period": "AM",
-          "exam_type": "２回難関大",
+          "exam_type": "1月25日入試（難関大）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 45,
@@ -261471,13 +261927,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-25",
+          "official_exam_key": "jan25-advanced",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261485,7 +261941,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1396,
           "school_id": 411
         },
@@ -261493,7 +261968,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "３回医科",
+          "exam_type": "2月5日入試（医科）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -261503,13 +261978,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "feb5-medical",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261517,7 +261992,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1397,
           "school_id": 411
         },
@@ -261525,7 +262019,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "３回東大",
+          "exam_type": "2月5日入試（東大）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -261535,13 +262029,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "feb5-todai",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261549,7 +262043,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1398,
           "school_id": 411
         },
@@ -261557,7 +262070,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "３回難関大",
+          "exam_type": "2月5日入試（難関大）",
           "target_gender": "男女",
           "capacity": null,
           "sapix_score": 0,
@@ -261567,13 +262080,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "feb5-advanced",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -261581,7 +262094,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www2.e-t.ed.jp/wp-content/uploads/2026/06/edotori-junior_2027.pdf",
+                "locator": "PDF 2枚目（印刷pp.1–2）試験日と応募コース、集合8:40"
+              }
+            }
+          },
           "id": 1399,
           "school_id": 411
         },
@@ -264877,9 +265409,9 @@
       "exam_schedules": [
         {
           "exam_year": 2027,
-          "exam_date": "01-19",
+          "exam_date": "01-18",
           "exam_time_period": "AM",
-          "exam_type": "専願３科",
+          "exam_type": "一般入試（専願・3教科型）",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 59,
@@ -264889,13 +265421,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-18",
+          "official_exam_key": "general-exclusive-3",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -264903,15 +265435,34 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              }
+            }
+          },
           "id": 1411,
           "school_id": 417
         },
         {
           "exam_year": 2027,
-          "exam_date": "01-19",
+          "exam_date": "01-18",
           "exam_time_period": "AM",
-          "exam_type": "専願４科",
+          "exam_type": "一般入試（専願・4教科型）",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 59,
@@ -264921,13 +265472,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-18",
+          "official_exam_key": "general-exclusive-4",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -264935,15 +265486,34 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              }
+            }
+          },
           "id": 1412,
           "school_id": 417
         },
         {
           "exam_year": 2027,
-          "exam_date": "01-19",
+          "exam_date": "01-18",
           "exam_time_period": "AM",
-          "exam_type": "３科",
+          "exam_type": "一般入試（併願・3教科型）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 65,
@@ -264953,13 +265523,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-18",
+          "official_exam_key": "general-concurrent-3",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -264967,15 +265537,34 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              }
+            }
+          },
           "id": 1413,
           "school_id": 417
         },
         {
           "exam_year": 2027,
-          "exam_date": "01-19",
+          "exam_date": "01-18",
           "exam_time_period": "AM",
-          "exam_type": "４科",
+          "exam_type": "一般入試（併願・4教科型）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 65,
@@ -264985,13 +265574,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-18",
+          "official_exam_key": "general-concurrent-4",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -264999,7 +265588,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.rakunan-h.ed.jp/publish/wp-content/uploads/2026/07/2027_rakunanjHS-youkou.pdf",
+                "locator": "PDF 2枚目（印刷p.1） 出願区分・試験日・時間割8:30"
+              }
+            }
+          },
           "id": 1414,
           "school_id": 417
         }
@@ -279968,7 +280576,7 @@
           "exam_year": 2027,
           "exam_date": "01-06",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般入試（併願）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 0,
@@ -279978,13 +280586,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-06",
+          "official_exam_key": "general-concurrent",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -279992,7 +280600,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+                "locator": "PDF 1–2枚目 一般入試の専願・併願、試験日、開始10:10"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+                "locator": "PDF 1–2枚目 一般入試の専願・併願、試験日、開始10:10"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+                "locator": "PDF 1–2枚目 一般入試の専願・併願、試験日、開始10:10"
+              }
+            }
+          },
           "id": 1514,
           "school_id": 442
         },
@@ -280000,7 +280627,7 @@
           "exam_year": 2027,
           "exam_date": "01-06",
           "exam_time_period": "AM",
-          "exam_type": "専願",
+          "exam_type": "一般入試（専願）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 0,
@@ -280010,13 +280637,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-06",
+          "official_exam_key": "general-exclusive",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -280024,7 +280651,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+                "locator": "PDF 1–2枚目 一般入試の専願・併願、試験日、開始10:10"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+                "locator": "PDF 1–2枚目 一般入試の専願・併願、試験日、開始10:10"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.saibi-heisei.ed.jp/wp-content/uploads/2026/09/R9_ippannyushi.pdf",
+                "locator": "PDF 1–2枚目 一般入試の専願・併願、試験日、開始10:10"
+              }
+            }
+          },
           "id": 1515,
           "school_id": 442
         }
@@ -281004,7 +281650,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 第1回",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 62,
@@ -281014,13 +281660,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-1-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -281028,7 +281674,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              }
+            }
+          },
           "id": 1519,
           "school_id": 444
         },
@@ -281036,7 +281701,7 @@
           "exam_year": 2027,
           "exam_date": "02-01",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "一般 第1回",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 63,
@@ -281046,13 +281711,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-01",
+          "official_exam_key": "general-1-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -281060,7 +281725,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/first_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              }
+            }
+          },
           "id": 1520,
           "school_id": 444
         },
@@ -281068,7 +281752,7 @@
           "exam_year": 2027,
           "exam_date": "02-02",
           "exam_time_period": "AM",
-          "exam_type": "２回",
+          "exam_type": "一般 第2回",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 64,
@@ -281078,13 +281762,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-02",
+          "official_exam_key": "general-2-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -281092,7 +281776,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              }
+            }
+          },
           "id": 1521,
           "school_id": 444
         },
@@ -281100,7 +281803,7 @@
           "exam_year": 2027,
           "exam_date": "02-02",
           "exam_time_period": "AM",
-          "exam_type": "２回",
+          "exam_type": "一般 第2回",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 64,
@@ -281110,13 +281813,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-02",
+          "official_exam_key": "general-2-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -281124,7 +281827,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/second_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              }
+            }
+          },
           "id": 1522,
           "school_id": 444
         },
@@ -281132,7 +281854,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "３回",
+          "exam_type": "一般 第3回",
           "target_gender": "男子",
           "capacity": null,
           "sapix_score": 66,
@@ -281142,13 +281864,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "general-3-boys",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -281156,7 +281878,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              }
+            }
+          },
           "id": 1523,
           "school_id": 444
         },
@@ -281164,7 +281905,7 @@
           "exam_year": 2027,
           "exam_date": "02-05",
           "exam_time_period": "AM",
-          "exam_type": "３回",
+          "exam_type": "一般 第3回",
           "target_gender": "女子",
           "capacity": null,
           "sapix_score": 66,
@@ -281174,13 +281915,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-02-05",
+          "official_exam_key": "general-3-girls",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -281188,7 +281929,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.shibushibu.jp/admission/detail/third_exam.html",
+                "locator": "2027年度募集要項 第32期一般生「試験日時」登校8:30"
+              }
+            }
+          },
           "id": 1524,
           "school_id": 444
         }
@@ -364925,7 +365685,7 @@
           "exam_year": 2027,
           "exam_date": "01-04",
           "exam_time_period": "AM",
-          "exam_type": "一般",
+          "exam_type": "教科型入試（併願）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 0,
@@ -364935,13 +365695,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-04",
+          "official_exam_key": "subject-concurrent",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -364949,7 +365709,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+                "locator": "PDF 2–3枚目 教科型入試の専願・併願、試験開始9:00"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+                "locator": "PDF 2–3枚目 教科型入試の専願・併願、試験開始9:00"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+                "locator": "PDF 2–3枚目 教科型入試の専願・併願、試験開始9:00"
+              }
+            }
+          },
           "id": 2055,
           "school_id": 601
         },
@@ -364957,7 +365736,7 @@
           "exam_year": 2027,
           "exam_date": "01-04",
           "exam_time_period": "AM",
-          "exam_type": "専願",
+          "exam_type": "教科型入試（専願）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 0,
@@ -364967,13 +365746,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-04",
+          "official_exam_key": "subject-exclusive",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -364981,7 +365760,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+                "locator": "PDF 2–3枚目 教科型入試の専願・併願、試験開始9:00"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+                "locator": "PDF 2–3枚目 教科型入試の専願・併願、試験開始9:00"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://www.konkougakuen.net/high/wp/wp-content/uploads/2026/07/f526b70f3a0950726a098abf44907178.pdf",
+                "locator": "PDF 2–3枚目 教科型入試の専願・併願、試験開始9:00"
+              }
+            }
+          },
           "id": 2056,
           "school_id": 601
         },
@@ -367887,7 +368685,7 @@
           "exam_year": 2027,
           "exam_date": "01-11",
           "exam_time_period": "AM",
-          "exam_type": "Ａ医進・選抜",
+          "exam_type": "Ａ日程4教科入試（医進・選抜）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 0,
@@ -367897,13 +368695,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-11",
+          "official_exam_key": "a-four-subject-medical",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -367911,7 +368709,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+                "locator": "募集要項 A日程午前「4教科入試」およびコース別出願パターン"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+                "locator": "募集要項 A日程午前「4教科入試」およびコース別出願パターン"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+                "locator": "募集要項 A日程午前「4教科入試」およびコース別出願パターン"
+              }
+            }
+          },
           "id": 2072,
           "school_id": 606
         },
@@ -367919,7 +368736,7 @@
           "exam_year": 2027,
           "exam_date": "01-11",
           "exam_time_period": "AM",
-          "exam_type": "Ａ特進",
+          "exam_type": "Ａ日程4教科入試（特進）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 0,
@@ -367929,13 +368746,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-11",
+          "official_exam_key": "a-four-subject-advanced",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -367943,7 +368760,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+                "locator": "募集要項 A日程午前「4教科入試」およびコース別出願パターン"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+                "locator": "募集要項 A日程午前「4教科入試」およびコース別出願パターン"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://suzukakyoei.ed.jp/suzuka6/entrance_examination/bosyu/",
+                "locator": "募集要項 A日程午前「4教科入試」およびコース別出願パターン"
+              }
+            }
+          },
           "id": 2073,
           "school_id": 606
         },
@@ -374314,7 +375150,7 @@
           "exam_year": 2027,
           "exam_date": "01-11",
           "exam_time_period": "AM",
-          "exam_type": "創発クラス特待Ａ",
+          "exam_type": "特待Ⅰ（創発クラス）",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 51,
@@ -374324,13 +375160,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-11",
+          "official_exam_key": "kaichi-2027-scholarship-1",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -374338,7 +375174,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+                "locator": "PDF 2枚目（印刷p.1）1月入試概要 特待Ⅰ列"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+                "locator": "PDF 2枚目（印刷p.1）1月入試概要 特待Ⅰ列"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+                "locator": "PDF 2枚目（印刷p.1）1月入試概要 特待Ⅰ列"
+              }
+            }
+          },
           "id": 2115,
           "school_id": 620
         },
@@ -374478,7 +375333,7 @@
           "exam_year": 2027,
           "exam_date": "01-15",
           "exam_time_period": "AM",
-          "exam_type": "特待Ｂ",
+          "exam_type": "特待Ⅱ",
           "target_gender": null,
           "capacity": null,
           "sapix_score": 43,
@@ -374488,13 +375343,13 @@
           "exam_end_at": null,
           "result_announced_at": null,
           "enrollment_deadline_at": null,
-          "source_url": null,
-          "verified_at": null,
+          "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+          "verified_at": "2026-12-22",
           "exam_time_note": null,
           "result_announcement_note": null,
           "enrollment_deadline_note": null,
-          "actual_exam_date": null,
-          "official_exam_key": null,
+          "actual_exam_date": "2027-01-15",
+          "official_exam_key": "kaichi-2027-scholarship-2",
           "application_start_at": null,
           "application_deadline_at": null,
           "assembly_at": null,
@@ -374502,7 +375357,26 @@
           "venues": null,
           "eligibility_note": null,
           "application_note": null,
-          "official_details": null,
+          "official_details": {
+            "identity_match_note": "2026-12-22再点検。対象の既存入試IDを公式要項に照合。偏差値の性別・コース別表示区分を保持。",
+            "field_evidence": {
+              "actual_exam_date": {
+                "status": "verified",
+                "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+                "locator": "PDF 2枚目（印刷p.1）1月入試概要 特待Ⅱ列"
+              },
+              "exam_time_period": {
+                "status": "verified",
+                "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+                "locator": "PDF 2枚目（印刷p.1）1月入試概要 特待Ⅱ列"
+              },
+              "exam_type": {
+                "status": "verified",
+                "source_url": "https://ikkanbu.kaichigakuen.ed.jp/wp-content/uploads/2026/10/%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85-%E6%94%B9%E8%A8%82%E7%89%88-2027light.pdf",
+                "locator": "PDF 2枚目（印刷p.1）1月入試概要 特待Ⅱ列"
+              }
+            }
+          },
           "id": 2118,
           "school_id": 620
         },

@@ -2,5 +2,5 @@
 2:I[9778,["6831","static/chunks/6831-99d0df76fc2e141a.js","8045","static/chunks/8045-fcae7e2dad8ad893.js","689","static/chunks/689-3aebda62c95eafb0.js","9633","static/chunks/9633-ac2dc8ba08046fa0.js","12","static/chunks/app/admission-plan/page-4e25fe2be1ea62bc.js"],"AdmissionPlanPage"]
 3:I[1091,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"hMLLZWSBwod3g6ELZj2qr"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"rxxBpTVIheA5fIBCFfUgW"}
 5:null
