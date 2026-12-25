@@ -1,3 +1,3 @@
 :HL["/_next/static/css/293310c73aef9324.css","style"]
 :HL["/images/og/learning/math-star-guard.jpg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"learning","param":null,"prefetchHints":0,"slots":{"children":{"name":"math-star-guard","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"8RRIiwowXJtrxLkqIr3pr"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"learning","param":null,"prefetchHints":0,"slots":{"children":{"name":"math-star-guard","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"mSIyW73xQtDnLV1wwdOSh"}

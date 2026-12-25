@@ -375,7 +375,6 @@ function bestiary() {
 
 function menu() {
   const record = progress.courses[courseKey()];
-  const units = [...new Set(poolFor(level).map((q) => q.unit))].filter(Boolean);
   return `<section class="paper menu">
     <img class="stage-art" src="doors.webp" alt="石のかべに三つのとびらがならぶ、とうの中">
     <h2>ステージをえらぼう</h2>
@@ -385,12 +384,12 @@ function menu() {
     </div>
     ${finalUnlocked(progress.records) ? "" : '<p class="meta">4つの学年をクリアすると遊べます</p>'}
     <h2 tabindex="-1" id="view-title">${LEVELS[level]}のぼうけん</h2>
-    ${level === "final" ? "<p>ふつう</p>" : `<div class="difficulty" aria-label="むずかしさ">${DIFFICULTIES.map((setting, index) =>
-      `<button data-difficulty="${index}" aria-pressed="${difficulty === index}">${setting.label}</button>`).join("")}</div>`}
+    <div class="difficulty" aria-label="むずかしさ">${DIFFICULTIES.map((setting, index) =>
+      `<button data-difficulty="${index}" aria-pressed="${(level === "final" ? 1 : difficulty) === index}" ${level === "final" ? "disabled" : ""}>${setting.label}</button>`).join("")}</div>
     <button data-action="trial">おためし · 小4 · 7問</button>
     ${challenge === level ? '<p class="callout">ちょうせんじょうがとどいた！ きみも番人にいどもう。</p>' : ""}
     ${challenge === "final" && level !== "final" ? '<p class="callout">全学年へのちょうせんじょうがとどいた！ まず学年ごとのステージをクリアしよう。</p>' : ""}
-    <p>目安は6分くらい。とびら ${DOORS} 問と番人バトル · ${poolFor(level).length} 問から出題 · ${units.join("、")}</p>
+    <p>目安は6分。とびら${DOORS}問と番人バトル。<br>漢字の読み書き・かんようく<br>全${poolFor(level).length}問から出題します。</p>
     <p class="meta">漢字は学年ごとの全ての字から出ます。かんようくはゲームでえらんだ言い方から出ます。</p>
     <div class="start-actions">
       <button class="start-adventure" data-action="start">ぼうけんを始める</button>
