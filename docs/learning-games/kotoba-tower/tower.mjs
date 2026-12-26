@@ -775,7 +775,7 @@ if (offlineSupported()) {
   void refreshOffline();
 } else displayOffline({ status: "unsupported" });
 
-document.querySelector("#site-return").addEventListener("click", async (event) => {
+document.querySelectorAll("#site-return, #math-star-guard-link").forEach((navigationLink) => navigationLink.addEventListener("click", async (event) => {
   event.preventDefault();
   const link = event.currentTarget;
   const status = document.querySelector("#site-status");
@@ -790,12 +790,14 @@ document.querySelector("#site-return").addEventListener("click", async (event) =
     if (!response.ok) throw new Error("Page unavailable");
     location.assign(link.href);
   } catch {
-    status.textContent = "学習ラボを開けません。つうしんがつながってからもどってください。このままゲームで遊べます。";
+    status.textContent = link.id === "math-star-guard-link"
+      ? "算数スターガードを開けません。つうしんがつながってから遊んでね。このままゲームで遊べます。"
+      : "学習ラボを開けません。つうしんがつながってからもどってください。このままゲームで遊べます。";
   } finally {
     window.clearTimeout(timeout);
     link.removeAttribute("aria-busy");
   }
-});
+}));
 
 render();
 
